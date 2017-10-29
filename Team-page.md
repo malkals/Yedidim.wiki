@@ -1,0 +1,7 @@
+Team Members:
+Bat Sheva Amar 
+Malky Leshinsky
+Avia Buskila
+Shira Aloi
+Rivka Havlin
+Sara Gibraltar 
