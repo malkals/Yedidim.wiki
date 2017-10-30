@@ -58,6 +58,6 @@ We will work by [google's](https://google.github.io/styleguide/javascriptguide.x
 #[ class diagram](https://github.com/malkals/dist/blob/master/Untitled%20Diagram.pdf)
 
 
-
+![](https://github.com/malkals/dist/blob/master/Untitled%20Diagram.jpg)
 
 
