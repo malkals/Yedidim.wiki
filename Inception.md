@@ -24,7 +24,7 @@ They will be able to contact one another, get information about events that happ
 
 * The developing  will be visual code . [ Visual Studio Code ](https://code.visualstudio.com/)
 *  our product will be a web app, so we will develop it with angular in the client side.
-* For the system's DB we will use a google's technology called firebase.
+* For the system's DB we will use a google's technology called firebase.[firebase](https://firebase.google.com/)
 * The server side will be developed using nodejs. 
 * our teem members will contact by chat or email server. 
 # product distributing:
