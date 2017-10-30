@@ -14,6 +14,14 @@ They will be able to contact one another, get information about events that happ
 |2|Prepare the UI (GUI) in order to show it to the customers. |2 week|
 |3|Connect the Google Map service to the application|2 week|
 |4|testing the application and cheeking bugs and comfortable of the application|2 week|
+# Development and Tools
+
+* The developing  will be visual code . [ Visual Studio Code ](https://code.visualstudio.com/)
+*  our product will be a web app, so we will develop it with angular2 in the client side.
+* For the system's DB we will use a google's technology called firebase.[firebase](https://firebase.google.com/)
+* The server side will be developed using nodejs. 
+* our teem members will contact by chat or email server. 
+# product distributing:
 # Risk Management
 | # | Risk| Severity  | Response |
 |---|------------|-------------|------------|
@@ -27,14 +35,7 @@ They will be able to contact one another, get information about events that happ
 |  8|  Client representative change |  Low  | The client will make sure in case of changing the representative to keep him/her informed with all the information that he/she needs to make this project work. |
 |  9|  One of the team members left |  Low  | Because our team contain 6 members the other 5 members will be able to continue the work after one member left. |
 |  10|  The product that was created is not good enough |  High | We will keep the client informed about the process and he will know the way the product is being build.|
-# Development and Tools
 
-* The developing  will be visual code . [ Visual Studio Code ](https://code.visualstudio.com/)
-*  our product will be a web app, so we will develop it with angular2 in the client side.
-* For the system's DB we will use a google's technology called firebase.[firebase](https://firebase.google.com/)
-* The server side will be developed using nodejs. 
-* our teem members will contact by chat or email server. 
-# product distributing:
 we will distribute our product using heroku.
 
 # code sharing:
