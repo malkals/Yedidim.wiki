@@ -8,7 +8,7 @@ The application will be developed in an agile (scrum) software development proce
 
 
 
-The appellation will have basic options with extension to additional functions for the cosmetician.
+
 Customer Functions:
 after registering to the system the costumer will be able to do one or more of the following options:
 choose the treatment type-for info about it and to view available treatment times, Setting an appointment and a reminder for it,view info about the institute,leave a meesage to the institute, order a particular product (may be expanded later). Additional functions for the Institute's cosmetologist:
