@@ -37,7 +37,7 @@ we will share our code via github.
 We will work by [google's](https://google.github.io/styleguide/javascriptguide.xml) coding conventions.
 # Initial planning and evaluation:
 | # | Task|do to |
-|---|---------|-------------|
+|---|--------------------|----------------------|
 |1|Presenting the idea to organize and coordinate expectations this part will include 
 the general design of the system.|1 iteration|
 |2|Prepare the UI (GUI) in order to show it to the customers. 
