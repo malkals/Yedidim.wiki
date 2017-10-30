@@ -7,6 +7,7 @@ https://en.wikipedia.org/wiki/Agile_management.
 # List of general (initial) characteristics of the product:
 The product will be a Web Application that will hold information about the volunteers and .
 They will be able to contact one another, get information about events that happens in our country and about people who need help.
+
 # Risk Management
 | # | Risk| Severity  | Response |
 |---|------------|-------------|------------|
@@ -34,12 +35,15 @@ we will distribute our product using heroku.
 we will share our code via github.
 # Coding Conventions:
 We will work by [google's](https://google.github.io/styleguide/javascriptguide.xml) coding conventions.
-# Schedule
+# Initial planning and evaluation:
 | # | Task|do to |
 |---|---------|-------------|
-|1|Presenting the idea to organize and coordinate expectations|1 week|
-|1|Write a basic app with all the required pages|1 week|
-
+|1|Presenting the idea to organize and coordinate expectations this part will include 
+the general design of the system.|1 iteration|
+|2|Prepare the UI (GUI) in order to show it to the customers. 
+|2 week|
+|3|Connect the Google Map service to the application|2 week|
+|4|testing the application and cheeking bugs and comfortable of the application|2 week|
 # use case diagram
 
 
