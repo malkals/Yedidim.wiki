@@ -7,4 +7,5 @@ Rivka Havlin
 Sara Gibraltar
 # In a team:
 
-# Customer recognition:     
+# Customer recognition: 
+# Ways of communication:    
