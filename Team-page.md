@@ -8,7 +8,6 @@ Sara Gibraltar
 # In a team:
 
 # Customer recognition: 
-הלקוח עבורו אנו מפתחות את האפליקציה הוא: "ידידים"-ארגון מתנדבים ארצי.
-האפליקציה תנהל ותתחזק מערך מתנדבים לארגון קיים-"ידידים" הנותן סיוע  במה שנקרא עזרה ראשונית-לא רפואית.
+The client for whom we are developing the application is "Yedidim" - a national volunteer organization. The application will manage and maintain an array of volunteers for an existing organization, Yedidim, which provides assistance in what is called initial non-medical assistance.
 
 # Ways of communication:    
