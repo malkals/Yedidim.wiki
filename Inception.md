@@ -33,7 +33,7 @@ we will distribute our product using heroku.
 # code sharing:
 we will share our code via github.
 # Coding Conventions:
-We will work by [google](https://google.github.io/styleguide/javascriptguide.xml)google's coding conventions.
+We will work by [google's](https://google.github.io/styleguide/javascriptguide.xml) coding conventions.
 # Schedule
 
 ניהול סיכונים – ערכו רשימה של הדברים שעלולים להפריע להצלחת הפרויקט. מצאו סיכונים מסוגים שונים - כאלו הקשורים למוצר עצמו, לפרויקט וגם מהצד העסקי. לכל אחד פרטו מה בדעתכם לעשות כדי להנמיך את הסיכון.
