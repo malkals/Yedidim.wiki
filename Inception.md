@@ -9,7 +9,7 @@ after registering to the system the volunteer will be able to do one or more of 
 The volunteer selects an area in which he is currently located and is updated by the volunteer whether he is available to go out to the event or not.
 The volunteer chooses the type of event he handles. Synchronization between volunteers - If a volunteer goes out to attend an event that requires no more than one volunteer, no more volunteers will be invited.
 There is a navigation function that helps the volunteer reach the aid area as quickly as possible.
-Throughout the work process we will set up meetings with the organization to show our progress and the product we reached at every stage.
+*** Throughout the work process we will set up meetings with the organization to show our progress and the product we reached at every stage.
 
 
 
