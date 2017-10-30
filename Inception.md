@@ -55,7 +55,7 @@ we will share our code via github.
 # Coding Conventions:
 We will work by [google's](https://google.github.io/styleguide/javascriptguide.xml) coding conventions.
 
-#class diagram
+#class diagram:
 ![](https://github.com/malkals/dist/blob/master/Untitled%20Diagram.jpg)
 
 
