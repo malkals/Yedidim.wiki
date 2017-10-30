@@ -14,8 +14,7 @@ Two other colleagues on the team know how to design high-quality applications. T
 # Customer recognition: 
 The client for whom we are developing the application is "Yedidim" - a national volunteer organization. The application will manage and maintain an array of volunteers for an existing organization, Yedidim, which provides assistance in what is called initial non-medical assistance.
 
-#Target market:
-
+# Target market:
 Our target market at the beginning is the existing volunteers of Friends, New Volunteers and those seeking help. We will also want to expand the application that will also be suitable for overseas organizations that operate in the same format for friends. Today, the "Friends" organization, which is spread over 23 different regions in the United States and England, A huge number of volunteers at Wikipedia are registered in New York's Bar-Park, receiving hundreds of calls each day, meaning that our future market is very large.
 
 # Team values:
