@@ -20,9 +20,9 @@ they will be able to contact one another, get information about events that happ
 | # | Task|do to |
 |---|--------------------|----------------------|
 |1|Presenting the idea to organize and coordinate expectations this part will include the general design of the system.|1 iteration|
-|2|Prepare the UI (GUI) in order to show it to the customers. |2 week|
-|3|Connect the Google Map service to the application|2 week|
-|4|testing the application and cheeking bugs and comfortable of the application|2 week|
+|2|Prepare the UI (GUI) in order to show it to the customers. |2 weeks|
+|3|Connect the Google Map service to the application|2 weeks|
+|4|testing the application and cheeking bugs and comfortable of the application|2 weeks|
 # Development and Tools
 
 * The developing  will be visual code . [ Visual Studio Code ](https://code.visualstudio.com/)
