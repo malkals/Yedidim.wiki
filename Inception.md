@@ -35,7 +35,7 @@ They will be able to contact one another, get information about events that happ
 |  8|  Client representative change |  Low  | The client will make sure in case of changing the representative to keep him/her informed with all the information that he/she needs to make this project work. |
 |  9|  One of the team members left |  Low  | Because our team contain 6 members the other 5 members will be able to continue the work after one member left. |
 |  10|  The product that was created is not good enough |  High | We will keep the client informed about the process and he will know the way the product is being build.|
-
+# product distributing:
 we will distribute our product using heroku.
 
 # code sharing:
