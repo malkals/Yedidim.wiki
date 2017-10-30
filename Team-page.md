@@ -16,8 +16,11 @@ The client for whom we are developing the application is "Yedidim" - a national 
 We will be contacted by the "Chat group" at github, Mail, And pre-planned meetings.   
 # Team values:
 • Responsibility - Every member of the group should feel fully responsible for the success of the project - to be perfect in every respect.
+
 • Complete time-
 1) to keep the times, and the schedule is organized.
 2) that we did not score a grade for tasks that were not submitted on time.
+
 • Listening - Each member of the group should listen to each other, listen to others' ideas - even if they are not planned in advance, be tolerant, and keep an open mind throughout the project.
+
 • Mutual trust in the group - the team members will help one another to succeed in the project and maintain a "positive spirit".
