@@ -9,6 +9,7 @@ The product will be a Web Application that will hold information about the volun
 They will be able to contact one another, get information about events that happens in our country and about people who need help.
 # Risk Management
 | # | Risk| Severity  | Response |
+|---|------------|-------------|------------|
 |  1|  High demand from the client |  High| Having a demand meeting from the beginning so we will be on the same level.
 What can't be done by us we will notify immediately. |
 |  2|  The client is changing his mind all the time | High   | We will have a main address for the project, we will receive the client demand at the beginning and will stay on track according to that. |
