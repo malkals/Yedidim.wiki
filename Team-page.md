@@ -12,8 +12,7 @@ One of the staff is working for an international development company in the U.S.
 Two other colleagues on the team know how to design high-quality applications. The rest of the staff has no employment experience.
 # Customer recognition: 
 The client for whom we are developing the application is "Yedidim" - a national volunteer organization. The application will manage and maintain an array of volunteers for an existing organization, Yedidim, which provides assistance in what is called initial non-medical assistance.
-# Ways of communication: 
-We will be contacted by the "Chat group" at github, Mail, And pre-planned meetings.   
+
 # Team values:
 • Responsibility - Every member of the group should feel fully responsible for the success of the project - to be perfect in every aspect.
 
@@ -24,3 +23,5 @@ We will be contacted by the "Chat group" at github, Mail, And pre-planned meetin
 • Listening - Each member of the group should listen to each other, listen to others' ideas - even if they are not planned in advance, be tolerant, and keep an open mind throughout the project.
 
 • Mutual trust in the group - the team members will help one another to succeed in the project and maintain a "positive spirit".
+# Ways of communication: 
+We will be contacted by the "Chat group" at github, Mail, And pre-planned meetings.   
