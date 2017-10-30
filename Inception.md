@@ -4,7 +4,9 @@ The application will be developed in an agile (scrum) software development proce
 
 [https://en.wikipedia.org/wiki/Agile_management.](https://en.wikipedia.org/wiki/Agile_management.)
 # development:
-
+The volunteer selects an area in which he is currently located and is updated by the volunteer whether he is available to go out to the event or not.
+The volunteer chooses the type of event he handles. Synchronization between volunteers - If a volunteer goes out to attend an event that requires no more than one volunteer, no more volunteers will be invited.
+There is a navigation function that helps the volunteer reach the aid area as quickly as possible.
 
 
 
