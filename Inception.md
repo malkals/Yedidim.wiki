@@ -20,10 +20,10 @@ They will be able to contact one another, get information about events that happ
 |  8|  Client representative change |  Low  | The client will make sure in case of changing the representative to keep him/her informed with all the information that he/she needs to make this project work. |
 |  9|  One of the team members left |  Low  | Because our team contain 6 members the other 5 members will be able to continue the work after one member left. |
 |  10|  The product that was created is not good enough |  High | We will keep the client informed about the process and he will know the way the product is being build.|
-# Development
+# Development and Tools
 
 * The developing  will be visual code . [ Visual Studio Code ](https://code.visualstudio.com/)
-*  our product will be a web app, so we will develop it with angular in the client side.
+*  our product will be a web app, so we will develop it with angular2 in the client side.
 * For the system's DB we will use a google's technology called firebase.[firebase](https://firebase.google.com/)
 * The server side will be developed using nodejs. 
 * our teem members will contact by chat or email server. 
@@ -32,6 +32,9 @@ we will distribute our product using heroku.
 
 # code sharing:
 we will share our code via github.
+# Coding Conventions:
+We will work by [google](https://google.github.io/styleguide/javascriptguide.xml)google's coding conventions.
+# Schedule
 
 ניהול סיכונים – ערכו רשימה של הדברים שעלולים להפריע להצלחת הפרויקט. מצאו סיכונים מסוגים שונים - כאלו הקשורים למוצר עצמו, לפרויקט וגם מהצד העסקי. לכל אחד פרטו מה בדעתכם לעשות כדי להנמיך את הסיכון.
 תחרות:
