@@ -4,4 +4,7 @@ Malky Leshinsky
 Avia Buskila    
 Shira Aloi    
 Rivka Havlin     
-Sara Gibraltar     
+Sara Gibraltar
+# In a team:
+
+# Customer recognition:     
