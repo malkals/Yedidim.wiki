@@ -23,8 +23,8 @@ they will be able to contact one another, get information about events that happ
 |---|--------------------|----------------------|
 |1|Presenting the idea to organize and coordinate expectations this part will include the general design of the system.|1 iteration|
 |2|Prepare the UI (GUI) in order to show it to the customers. |2 weeks|
-|3|Connect the Google Map service to the application|1.5 weeks|
-|4|testing the application and cheeking bugs and comfortable of the application|3 weeks|
+|3|develop the app for the volunteers.|3 weeks|
+|4|testing the application and cheeking bugs and comfortable of the application|1.5 weeks|
 
 
 # Risk Management
