@@ -39,7 +39,7 @@ they will be able to contact one another, get information about events that happ
 |  7|Our code is not readable |Medium |The biggest solution we have is to keep our code record and make sure that what we do is understandable by our teammate. we will record the code.|
 |  8|  Client representative change |  Low  | The client will make sure in case of changing the representative to keep him/her informed with all the information that he/she needs to make this project work. |
 |  9|  One of the team members left |  Low  | Because our team contain 6 members the other 5 members will be able to continue the work after one member left. |
-|  10|  The product that was created is not good enough |  High | We will keep the client informed about the process and he will know the way the product is being build.|
+|  10|  The product that was created is not good enough |  Low | We will keep the client informed about the process and he will know the way the product is being build.|
 # Development and Tools
 
 * The developing  will be visual code . [ Visual Studio Code ](https://code.visualstudio.com/)
