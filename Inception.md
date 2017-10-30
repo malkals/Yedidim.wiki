@@ -14,8 +14,8 @@ after registering to the system the costumer will be able to do one or more of t
 choose the treatment type-for info about it and to view available treatment times, Setting an appointment and a reminder for it,view info about the institute,leave a meesage to the institute, order a particular product (may be expanded later). Additional functions for the Institute's cosmetologist:
 Approval of customers and their joining to the service,Entering general information, Update prices,add new treatment, Send a message to many customers, View messages and answer questions, Possibility of managing the stock of products used by the institute, Option to sell products (possibly as an extension below).
 # List of general (initial) characteristics of the product:
-The product will be a Web Application that will hold information about the volunteers and .
-They will be able to contact one another, get information about events that happens in our country and about people who need help.
+The product will be a Web Application that will hold information about the volunteers and 
+they will be able to contact one another, get information about events that happens in our country and about people who need help.
 # Initial planning and evaluation:
 | # | Task|do to |
 |---|--------------------|----------------------|
