@@ -1,7 +1,12 @@
 # Process:
 The application will be developed in an agile (scrum) software development process.that includes releases after each sprint.
-https://en.wikipedia.org/wiki/Agile_management.
+***
 
+https://en.wikipedia.org/wiki/Agile_management.
+***
+# List of general (initial) characteristics of the product:
+The product will be a Web Application that will hold information about the volunteers and .
+They will be able to contact one another, get information about events that happens in our country and about people who need help.
 
 
 
