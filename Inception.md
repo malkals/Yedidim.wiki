@@ -25,7 +25,7 @@ they will be able to contact one another, get information about events that happ
 |2|Prepare the UI (GUI) in order to show it to the customers. |2 weeks|
 |3|develop the app for the volunteers.|3 weeks|
 |4|testing the application and cheeking bugs and comfortable of the application|1.5 weeks|
-
+|5|Final examination of the final product with the organization of the association|1.5 weeks|
 
 # Risk Management
 | # | Risk| Severity  | Response |
