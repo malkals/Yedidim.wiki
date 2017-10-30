@@ -21,7 +21,7 @@ They will be able to contact one another, get information about events that happ
 * For the system's DB we will use a google's technology called firebase.[firebase](https://firebase.google.com/)
 * The server side will be developed using nodejs. 
 * our teem members will contact by chat or email server. 
-# product distributing:
+
 # Risk Management
 | # | Risk| Severity  | Response |
 |---|------------|-------------|------------|
