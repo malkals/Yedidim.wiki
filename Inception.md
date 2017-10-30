@@ -1,4 +1,4 @@
-# Process:
+* * # Process:
 The application will be developed in an agile (scrum) software development process.that includes releases after each sprint.
 ***
 
@@ -22,11 +22,11 @@ They will be able to contact one another, get information about events that happ
 |  10|  The product that was created is not good enough |  High | We will keep the client informed about the process and he will know the way the product is being build.|
 # Development
 
-*The developing  will be visual code.
-* our product will be a web app, so we will develop it with angular in the client side.
-*For the system's DB we will use a google's technology called firebase.
-*The server side will be developed using nodejs. 
-*our teem members will contact by chat or email server. 
+* The developing  will be visual code.
+*  our product will be a web app, so we will develop it with angular in the client side.
+* For the system's DB we will use a google's technology called firebase.
+* The server side will be developed using nodejs. 
+* our teem members will contact by chat or email server. 
 
 
 
