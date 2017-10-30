@@ -38,6 +38,9 @@ We will work by [google's](https://google.github.io/styleguide/javascriptguide.x
 | # | Task|do to |
 |---|---------|-------------|
 |1|Presenting the idea to organize and coordinate expectations|1 week|
+|1|Write a basic app with all the required pages|1 week|
+
+# use case diagram
 
 
 
