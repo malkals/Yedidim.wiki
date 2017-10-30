@@ -1,5 +1,7 @@
-#Development methods:
+# Process:
 The application will be developed in an agile (scrum) software development process.that includes releases after each sprint.
+https://en.wikipedia.org/wiki/Agile_management.
+
 
 
 
