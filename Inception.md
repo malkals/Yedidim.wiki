@@ -27,9 +27,11 @@ They will be able to contact one another, get information about events that happ
 * For the system's DB we will use a google's technology called firebase.
 * The server side will be developed using nodejs. 
 * our teem members will contact by chat or email server. 
+# product distributing:
+we will distribute our product using heroku.
 
-
-
+# code sharing:
+we will share our code via github.
 
 ניהול סיכונים – ערכו רשימה של הדברים שעלולים להפריע להצלחת הפרויקט. מצאו סיכונים מסוגים שונים - כאלו הקשורים למוצר עצמו, לפרויקט וגם מהצד העסקי. לכל אחד פרטו מה בדעתכם לעשות כדי להנמיך את הסיכון.
 תחרות:
