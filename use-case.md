@@ -14,3 +14,10 @@
 |Extent and level|   |
 |Stakeholders and interests|         |
 |Description||
+|trigger||
+|Prerequisite.||
+|Successful termination conditions||
+|Finish failure conditions.||
+|Main success scenario||
+|Error extensions||
+|Alternative scenarios||
