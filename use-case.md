@@ -22,9 +22,11 @@
 |**Description**||
 |**trigger**|needy is in the system and chooses the option of request |
 |**Prerequisite.**|needy past the login state|
-|**Successful termination conditions**||
-|**Finish failure conditions.**||
-|**Main success scenario**||
+|**Successful termination conditions**|professional volunteer arrived quick|
+|**Finish failure conditions.**|not professional volunteer arrived or needy waited a long time for a volunteer arrival  |
+|**Main success scenario**|1.
+2.
+3.|
 |**Error extensions**||
 |**Alternative scenarios**||
 
