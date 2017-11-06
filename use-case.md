@@ -16,8 +16,7 @@
 |**Main actor.**|needy|
 |**Goal**|wants to get help fast|
 |**Extent and level**|   |
-|**Stakeholders and interests**|needy-to get help
-                          organisation-serves to client |
+|**Stakeholders and interests**|needy-to get help, organisation-serves to client |
 |**Description**||
 |**trigger**||
 |**Prerequisite.**||
