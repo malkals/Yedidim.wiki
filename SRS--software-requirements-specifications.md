@@ -11,7 +11,7 @@
 
 ### Overview
 
-## [Use cases]()
+## [Use cases](https://github.com/malkals/Yedidim/wiki/use-case)
 
 ### Actor & Stakeholer Table
 
