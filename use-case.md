@@ -13,10 +13,11 @@
 # Formal main usage scenarios:
 |scenario name|needy asks for help|
 |-----------|-----------------------------|
-|**Main actor.**|         |
-|**Goal**|                   |
+|**Main actor.**|needy|
+|**Goal**|wants to get help fast|
 |**Extent and level**|   |
-|**Stakeholders and interests**|         |
+|**Stakeholders and interests**|needy-to get help
+organisation-serves to client |
 |**Description**||
 |**trigger**||
 |**Prerequisite.**||
@@ -31,7 +32,7 @@
 
 |scenario name|organisation calls a volunteer to come help |
 |-----------|-----------------------------|
-|**Main actor.**|         |
+|**Main actor.**|organisation  |
 |**Goal**|                   |
 |**Extent and level**|   |
 |**Stakeholders and interests**|         |
