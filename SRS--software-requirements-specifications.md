@@ -25,7 +25,7 @@
 
 ## [Other / Non-functional Requirements]()
 
-## [Environmental Requirements]()
+## [Environmental Requirements](https://github.com/malkals/Yedidim/wiki/Environmental-Requirements)
 
 ### Hardware Requirements
 
