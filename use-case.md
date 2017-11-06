@@ -8,10 +8,28 @@
 ||organisation||to be updated if there is a volunteer who went out to a call|
 
 # Main Use-case Diagram
-
+(לא מצליחה להעלות את זה כי יש לי אינטרנט רימון...)
 
 # Formal main usage scenarios:
-|scenario name|ask for help|
+|scenario name|needy asks for help|
+|-----------|-----------------------------|
+|**Main actor.**|         |
+|**Goal**|                   |
+|**Extent and level**|   |
+|**Stakeholders and interests**|         |
+|**Description**||
+|**trigger**||
+|**Prerequisite.**||
+|**Successful termination conditions**||
+|**Finish failure conditions.**||
+|**Main success scenario**||
+|**Error extensions**||
+|**Alternative scenarios**||
+
+
+
+
+|scenario name|organisation calls a volunteer to come help |
 |-----------|-----------------------------|
 |**Main actor.**|         |
 |**Goal**|                   |
