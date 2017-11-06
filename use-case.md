@@ -44,7 +44,7 @@
 |**Finish failure conditions.**|the volunteer didnt add any skill  |
 |**Main success scenario**|**1**.system shows volunteer a screen with skills categories <br>**2**.volunteer chooses from the screen type of the profession he wants to add <br> **3**.system shows volunteer his new list of skills categories <br>**4**.the system now sends only relevant notifications to the volunteer |
 |**Error extensions**|The system sends irelevant notifications to the volunteer|
-|**Alternative scenarios**||
+|**Alternative scenarios**|/|
 
 
 
