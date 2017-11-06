@@ -23,8 +23,8 @@
 |**trigger**|needy is in the system and chooses the option of get help |
 |**Prerequisite.**|needy past the login state|
 |**Successful termination conditions**|professional volunteer arrived quick|
-|**Finish failure conditions.**|not professional volunteer arrived or needy waited a long time for a volunteer arrival  |
-|**Main success scenario**|1.system shows volunteer a screen with an option of get help <br>2.needy chooses from the screen type of the profession he needs help at<br> 3.system shows volunteer his address and asks him to confirm it<br>4.organisation sends to close volunteer with same profession as profession of help needed pop up to go help at the address of the current needy<br>5.volunteer updates he is going out for this call<br>7.a screen with the name of the volunteer appears in the need's screen |
+|**Finish failure conditions.**|a not professional volunteer arrived or needy waited a long time for a volunteer arrival  |
+|**Main success scenario**|**1**.system shows volunteer a screen with an option of get help <br>**2**.needy chooses from the screen type of the profession he needs help at<br> **3**.system shows volunteer his address and asks him to confirm it<br>**4**.organisation sends to close volunteer with same profession as profession of help needed pop up to go help at the address of the current needy<br>**5**.volunteer updates he is going out for this call<br>**6**.a screen with the name of the volunteer appears in the need's screen |
 |**Error extensions**||
 |**Alternative scenarios**||
 
