@@ -14,10 +14,7 @@
 
 # Formal main usage scenarios:
 |scenario name|needy asks for help|
-|-----------|-----------------------------                                                                                 
-                                                                                                                           
-                                                                                                                           
-                                         |
+|-----------|-----------------------------|                                                                                                                                                                                                            
 |**Main actor.**|needy|
 |**Goal**|wants to get help fast|
 |**Extent and level**|   |
@@ -27,8 +24,7 @@
 |**Prerequisite.**|needy past the login state|
 |**Successful termination conditions**|professional volunteer arrived quick|
 |**Finish failure conditions.**|not professional volunteer arrived or needy waited a long time for a volunteer arrival  |
-|**Main success scenario**          |1.
-2.     3.|
+|**Main success scenario**|1.system shows volunteer a screen with an option of get help <br>2.  |
 |**Error extensions**||
 |**Alternative scenarios**||
 
