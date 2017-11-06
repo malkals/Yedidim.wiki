@@ -5,7 +5,7 @@
 ||get a professional help|
 |**volunteer**|to provide help quickly|
 ||to provide help professionally|
-|**organisation**|to be updated if there is a volunteer who went out to a call|
+|**organization**|to be updated if there is a volunteer who went out to a call|
 ||volunteers should help needs quickly|
 ||volunteers should help needs professionally|
 
