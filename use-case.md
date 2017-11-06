@@ -4,9 +4,10 @@
 |**needy.**|get help as quick as possible|
 ||get a professional help|
 |**volunteer**|to provide help quickly|
-||to provide help efficiently|
+||to provide help professionally|
 |organisation|to be updated if there is a volunteer who went out to a call|
-||volunteers should help needs in the best way|
+||volunteers should help needs quickly|
+||volunteers should help needs professionally|
 
 # Main Use-case Diagram
 (לא מצליחה להעלות את זה כי יש לי אינטרנט רימון...)
