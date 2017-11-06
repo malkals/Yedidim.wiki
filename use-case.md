@@ -5,7 +5,7 @@
 ||get a professional help|
 |**volunteer**|to provide help quickly|
 ||to provide help professionally|
-|organisation|to be updated if there is a volunteer who went out to a call|
+|**organisation**|to be updated if there is a volunteer who went out to a call|
 ||volunteers should help needs quickly|
 ||volunteers should help needs professionally|
 
@@ -20,8 +20,8 @@
 |**Extent and level**|   |
 |**Stakeholders and interests**|needy-to get help, organisation-serves to client |
 |**Description**||
-|**trigger**||
-|**Prerequisite.**||
+|**trigger**|needy is in the system and chooses the option of request |
+|**Prerequisite.**|needy past the login state|
 |**Successful termination conditions**||
 |**Finish failure conditions.**||
 |**Main success scenario**||
