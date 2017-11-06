@@ -20,11 +20,11 @@
 |**Extent and level**|   |
 |**Stakeholders and interests**|needy-to get help, organisation-serves to client |
 |**Description**||
-|**trigger**|needy is in the system and chooses the option of request |
+|**trigger**|needy is in the system and chooses the option of get help |
 |**Prerequisite.**|needy past the login state|
 |**Successful termination conditions**|professional volunteer arrived quick|
 |**Finish failure conditions.**|not professional volunteer arrived or needy waited a long time for a volunteer arrival  |
-|**Main success scenario**|1.system shows volunteer a screen with an option of get help <br>2.  |
+|**Main success scenario**|1.system shows volunteer a screen with an option of get help <br>2.needy chooses from the screen type of the profession he needs help at<br> 3.   |
 |**Error extensions**||
 |**Alternative scenarios**||
 
