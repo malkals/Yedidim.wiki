@@ -6,6 +6,10 @@
 |**volunteer**|to provide help quickly|
 ||to provide help efficiently|
 ||organisation||to be updated if there is a volunteer who went out to a call|
+
+**Main Use-case Diagram**
+
+
 # Formal main usage scenarios:
 |scenario name|ask for help|
 |-----------|-----------------------------|
