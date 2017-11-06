@@ -6,6 +6,7 @@
 |**volunteer**|to provide help quickly|
 ||to provide help efficiently|
 |organisation|to be updated if there is a volunteer who went out to a call|
+||volunteers should help needs in the best way|
 
 # Main Use-case Diagram
 (לא מצליחה להעלות את זה כי יש לי אינטרנט רימון...)
