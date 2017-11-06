@@ -12,6 +12,8 @@
 # Main Use-case Diagram
 ![usecase](https://github.com/malkals/Yedidim/blob/master/uml.png)
 
+* typo-(except- accept)
+
 # Formal main usage scenarios:
 1.
 |scenario name|needy asks for help|
