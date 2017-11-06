@@ -10,7 +10,7 @@
 ||volunteers should help needs professionally|
 
 # Main Use-case Diagram
-(לא מצליחה להעלות את זה כי יש לי אינטרנט רימון...)
+![usecase](https://github.com/malkals/Yedidim/blob/master/uml.png)
 
 # Formal main usage scenarios:
 |scenario name|needy asks for help|
