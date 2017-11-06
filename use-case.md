@@ -20,7 +20,7 @@
 |**Goal**|wants to get help fast|
 |**Extent and level**| needy,volunteer, organization  |
 |**Stakeholders and interests**|needy-to get help, organisation-serves to client |
-|**Description**||
+|**Description**|the needy needs help from yedidim's volunteer,he choose one of the categories option of the helps and update his address|
 |**trigger**|needy is in the system and chooses the option of get help |
 |**Prerequisite.**|needy passed the login state|
 |**Successful termination conditions**|professional volunteer arrived quick|
