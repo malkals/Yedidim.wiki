@@ -1,12 +1,7 @@
-Prototype & Risk Status
-
-SRS-Review-Summary
-
-Optional: SRS External Document:
 
 
 
-# [Introduction]()
+## [Introduction]()
 
 ### Goal
 
@@ -16,7 +11,7 @@ Optional: SRS External Document:
 
 ### Overview
 
-# [Use cases]()
+## [Use cases]()
 
 ### Actor & Stakeholer Table
 
@@ -26,16 +21,16 @@ Optional: SRS External Document:
 
 ### UC2
 
-# [User Stories]()
+## [User Stories]()
 
-# [Other / Non-functional Requirements]()
+## [Other / Non-functional Requirements]()
 
-# [Environmental Requirements]()
+## [Environmental Requirements]()
 
 ### Hardware Requirements
 
 ### Additional Requirements
 
-# [User Interface Prototype]()
+## [User Interface Prototype]()
 
-# [Requirements Table (optional)]()
+## [Requirements Table (optional)]()
