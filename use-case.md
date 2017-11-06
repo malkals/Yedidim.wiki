@@ -13,6 +13,7 @@
 ![usecase](https://github.com/malkals/Yedidim/blob/master/uml.png)
 
 # Formal main usage scenarios:
+1.
 |scenario name|needy asks for help|
 |-----------|-----------------------------|                                                                                                                                                                                                            
 |**Main actor.**|needy|
@@ -29,7 +30,7 @@
 |**Alternative scenarios**||
 
 
-# Formal main usage scenarios:
+2.
 |scenario name|add profession(volunteer)|
 |-----------|-----------------------------|                                                                                                                                                                                                            
 |**Main actor.**|volunteer|
