@@ -1,1 +1,8 @@
-ד
+![1](https://github.com/malkals/Yedidim/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png)
+![2](https://github.com/malkals/Yedidim/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%942.png)
+![3](https://github.com/malkals/Yedidim/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%943.png)
+![4](https://github.com/malkals/Yedidim/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%944.png)
+![5](https://github.com/malkals/Yedidim/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%945.png)
+![6](https://github.com/malkals/Yedidim/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%946.png)
+![7](https://github.com/malkals/Yedidim/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%947.png)
+![8](https://github.com/malkals/Yedidim/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%948.png)
