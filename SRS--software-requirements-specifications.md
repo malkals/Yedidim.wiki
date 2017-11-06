@@ -21,7 +21,7 @@
 
 ### UC2
 
-## [User Stories]()
+## [User Stories](https://github.com/malkals/Yedidim/wiki/User-Stories)
 
 ## [Other / Non-functional Requirements]()
 
