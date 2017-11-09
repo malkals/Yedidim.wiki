@@ -4,7 +4,7 @@
 ## Related Documentation
 * [Risk Management](https://github.com/malkals/Yedidim/wiki/Inception#risk-management)
 * [user manual](https://github.com/malkals/Yedidim/wiki/User-Interface-Prototype)
-* [SDS](https://github.com/malkals/Yedidim/wiki/Main-Product-Features-&-Capabilities)
+## [Main-Product-Features-&-Capabilities](https://github.com/malkals/Yedidim/wiki/Main-Product-Features-&-Capabilities) 
 
 ## UML modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
