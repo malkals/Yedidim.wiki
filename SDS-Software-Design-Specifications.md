@@ -12,7 +12,7 @@
 ### Deployment Diagrams
 ### CRC Cards & Class Diagrams
 ### Behavior : Sequence and/or State Diagrams
-### [Persistence](
+### [Persistence](https://github.com/malkals/Yedidim/wiki/presistnes)
 ### Non-functional Requirements
 ### Security
 ### Initial Test Plan (optional)
