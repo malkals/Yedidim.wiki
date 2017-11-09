@@ -11,6 +11,3 @@ Risk High-Medium-Low.
 |5|Request for volunteer and Add new volunteer|The system administrator accepts the volunteers' request to volunteer. You can add new volunteers with certain certificate||Medium|
 |6|Status update |Every volunteer can update in the personal area of his application which areas he can volunteer and what categories of assistance he can submit||Medium|
 |7|Real-time availability update|Each volunteer updates when a call arrives in real time if it is available to go out to an event or not||Medium|
-|8|--------------------|----------------------|-----------|---------|
-|8|--------------------|----------------------|-----------|---------|
-|9|--------------------|----------------------|-----------|---------|
