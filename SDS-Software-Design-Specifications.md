@@ -1,5 +1,6 @@
 # SDS-Software Design Specifications
-## [Introduction Document Goals](https://github.com/malkals/Yedidim/wiki/Introduction-Document-Goals)
+## [Introduction Document Goals](https://github.com/malkals/Yedidim/wiki/Introduction-Document-Goals) includes:
+### main Goals
 ## [Main Product Features & Capabilities](https://github.com/malkals/Yedidim/wiki/Main-Product-Features-&-Capabilities)
 
 ## Related Documentation
