@@ -2,7 +2,7 @@ Priority from 1 (very low) to 10 (very high).
 
 Risk High-Medium-Low.
 
-|  | Main Capability|Capability Description |Capability Priority|Risks Level|
+|  | Main Capability|Capability Description |Risk Description|Risks Level|
 |---|--------------------|----------------------|----------|-----------|
 |1|Register to the system|Volunteers members need to be able to register to the system and get their permissions|10|High|
 |2|send a category of assistance in Real Time |Every needy person chooses a category of assistance to which he is in need and this is sent in real time to the relevant volunteers.|10|High|
