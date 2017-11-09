@@ -2,7 +2,7 @@
 ## Introduction Document Goals
 ### Main Product Features & Capabilities
 ## Related Documentation
-* [Risk Management](https://github.com/malkals/Yedidim/wiki/Inception)
+* [Risk Management](https://github.com/malkals/Yedidim/wiki/Inception#risk-management)
 * [user manual]()
 * [sds]()
 * [SDS Review Summary]()
