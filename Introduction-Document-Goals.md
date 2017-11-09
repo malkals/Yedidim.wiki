@@ -1,5 +1,5 @@
-This document will describe in detail the software architecture and design of the project native application.The document we will describe the structure of the various classes.This document will provide several views of the system design to facilitate communication and understanding of the system. He intends to capture and pass on the significant architectural and design decisions made for this project.<br><br>
-**main Goals**
+This document will describe in detail the software architecture and design of the project native application.The document we will describe the structure of the various classes.This document will provide several views of the system design to facilitate communication and understanding of the system. He intends to capture and pass on the significant architectural and design decisions made for this project.<br>
+# **main Goals# **
 1.Planning the system correctly and efficiently.
 2.Preparation of neat code divided into organized structures
 3.Checking the correctness of the software design.
