@@ -6,7 +6,7 @@ Risk High-Medium-Low.
 |---|--------------------|----------------------|----------|-----------|
 |1|Register to the system|Volunteers members need to be able to register to the system and get their permissions|10|High|
 |2|--------------------|----------------------|-----------|---------|
-|3|Add event at Real Time Location|----------------------|-----------|---------|
+|3|Add event at Real Time Location|Every  needy adds a real-time event from the field and shares the rest of the volunteers with The application.The application should report the event location every 30-60 second.|10|High|
 |4|--------------------|----------------------|-----------|---------|
 |5|--------------------|----------------------|-----------|---------|
 |6|--------------------|----------------------|-----------|---------|
