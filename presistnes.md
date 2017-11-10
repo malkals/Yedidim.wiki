@@ -1,6 +1,8 @@
 The data will be stored in firebase's  Cloud Firestore DB which will allow us the  realtime fact we need,
-the Data model In Cloud Firestore is collections and documents, the unit of storage is the document. A document is a lightweight record that contains fields, which map to values. Each document is identified by a name.Documents live in collections, which are simply containers for documents.
-are collections(~) and documents(-) will be as followed:<br>
+the Data model In Cloud Firestore is collections and documents, the unit of storage is the document. A document is a lightweight record that contains fields, which map to values. Each document is identified by a name.Documents live in collections, which are simply containers for documents.<br>
+
+our collections(~) and documents(-) will be as followed:<br>
+
  ~volunteers<br>
    -v_1<br>
    user_name:Malky<br>
@@ -29,6 +31,7 @@ are collections(~) and documents(-) will be as followed:<br>
    user_password:1256<br>
    defult_city:lakewood<br>
    current_location:1 Chicanos Dr Lakewood NJ<br>
+
 ~calls<br>
   -c_1<br>
    call_id:123<br>
