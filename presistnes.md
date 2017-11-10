@@ -38,8 +38,8 @@ our collections(~) and documents(-) will be as followed:<br>
    date:5/6/2017 12:43<br>
    profession:flat-tire<br>
    accepted_status:true<br>
-   v_username:bat-7<br>
-   n_username:Shira <br>
+   volunteer:v_1<br>
+   neddy:n_2<br>
 
 
 
