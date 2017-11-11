@@ -41,7 +41,7 @@ Risk High-Medium-Low.
 ### Deployment Diagrams
 ### CRC Cards & Class Diagrams
 ### Behavior : Sequence and/or State Diagrams
-### [Persistence](https://github.com/malkals/Yedidim/wiki/Persistence)
+### Persistence
 The data will be stored in firebase's  Cloud Firestore DB which will allow us the  realtime fact we need,
 the Data model In Cloud Firestore is collections and documents, the unit of storage is the document. A document is a lightweight record that contains fields, which map to values. Each document is identified by a name.Documents live in collections, which are simply containers for documents.<br>
 
