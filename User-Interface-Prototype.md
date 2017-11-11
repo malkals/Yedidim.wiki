@@ -1,5 +1,5 @@
-##About the App
-##Installation
+## About the App
+## Installation
 
 # Volunteer application
 ![1](https://github.com/malkals/Yedidim/blob/master/1.png)
