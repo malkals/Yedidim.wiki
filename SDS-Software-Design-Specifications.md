@@ -94,6 +94,9 @@ our collections(~) and documents(-) will be as followed:<br>
 
 
 ### Non-functional Requirements
+*Admin create Users.
+*Simple intuitive design.
+*Web platform.
 ### Security
 ### Initial Test Plan (optional)
 ### Wireframes
