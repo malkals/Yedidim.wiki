@@ -99,4 +99,12 @@ our collections(~) and documents(-) will be as followed:<br>
 * Web platform.
 ### Security
 ### Initial Test Plan (optional)
+* Accessing from different Mobile Phones .
+* Opening dummy accounts and check the behavior the application.
+* After insert a new volunteers to the BD there is a need to verify that all data was fully and correctly uploaded.
+* Check the availability of push notifications by sending event and attendance form submit.
+* Build prototype sketch and present it to the client
+* Testing the application with the client framework
+* Test the database by trying to save a lot of information and see how we maintain it effectively.
+
 ### Wireframes
