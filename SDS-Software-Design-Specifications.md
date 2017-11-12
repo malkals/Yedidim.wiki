@@ -26,7 +26,8 @@ Risk High-Medium-Low.
 |1|Log In |*  Volunteers  can login to the system with permissions.<br>* the needy can login to the system ||High|
 |2|Register to the system|* Volunteers members need to be able to register to the system and get their permissions<br>*needy  need to be able to register to the system||High|
 |3|send a category of assistance in Real Time |Every needy person chooses a category of assistance to which he is in need and this is sent in real time to the relevant volunteers.||High|
-|4|send in Real Time Location|Each needy updates a real-time address from the event. The application should inform the volunteers about the location of the event up to about 30-60 seconds.||High|
+|4|send in Real Time Location|Each need updates a real-time address from the event.
+The system is updated in real time on the location of the volunteers, and accordingly the application should inform the relevant volunteers about the location of the event up to 30-60 seconds.||High|
 |5|Request for volunteer and Add new volunteer|The system administrator accepts the volunteers' request to volunteer. You can add new volunteers with certain certificate||Medium|
 |6|Status update |Every volunteer can update in the personal area of his application which areas he can volunteer and what categories of assistance he can submit||Medium|
 |7|Real-time availability update|Each volunteer updates when a call arrives in real time if it is available to go out to an event or not||Medium|
