@@ -30,7 +30,6 @@ they will be able to contact one another, get information about events that happ
 
 # Risk Management
 reasonability from 1 (very low) to 3 (very high).
-
 Severity  High-Medium-Low.
 | # | Risk| Severity  | Response |reasonability|
 |---|------------|-------------|------------|-----|
