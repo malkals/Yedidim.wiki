@@ -104,6 +104,9 @@ our collections(~) and documents(-) will be as followed:<br>
 * Admin create Users.
 * Simple intuitive design.
 * Web platform.
+* Response time.
+*Documentation.
+*Extensibility (adding features, and carry-forward of customizations at next major version upgrade).
 
 ### Initial Test Plan (optional)
 * Accessing from different Mobile Phones .
