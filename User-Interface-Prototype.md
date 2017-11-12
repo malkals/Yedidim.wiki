@@ -11,7 +11,7 @@ This is a android application, so nothing need to be installed,except the applic
 for the Volunteer:<br>
 To use the application, you will need an account (free, issued by 'YEDIDIM'  members ) to log in. The application is password protected and only the YEDIDIM's members  will have access to that YEDIDIM's application.
 for the needy:<br>
-To use the application, you will need an account (free, issued by 'YEDIDIM'  members ) to log in. The application is password protected and only the YEDIDIM's members  will have access to that YEDIDIM's application.
+To use the application, you will need an account (free, issued by 'YEDIDIM'  members ) to log in. The application is password protected .
 
 # Volunteer application
 ![1](https://github.com/malkals/Yedidim/blob/master/1.png)
