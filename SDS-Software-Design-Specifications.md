@@ -40,6 +40,7 @@ Risk High-Medium-Low.
 ## UML modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 ### Deployment Diagrams
+![](https://github.com/malkals/Yedidim/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png)
 ### CRC Cards & class Diagram
 ![crc cards](https://github.com/malkals/Yedidim/blob/master/Crc%20cards-page-0.jpg)
 ![crc cards](https://github.com/malkals/Yedidim/blob/master/Crc%20cards-page-1.jpg)
