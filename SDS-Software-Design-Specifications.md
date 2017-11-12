@@ -102,7 +102,7 @@ our collections(~) and documents(-) will be as followed:<br>
 * Admin create Users.
 * Simple intuitive design.
 * Web platform.
-### Security
+
 ### Initial Test Plan (optional)
 * Accessing from different Mobile Phones .
 * Opening dummy accounts and check the behavior the application.
@@ -111,5 +111,3 @@ our collections(~) and documents(-) will be as followed:<br>
 * Build prototype sketch and present it to the client
 * Testing the application with the client framework
 * Test the database by trying to save a lot of information and see how we maintain it effectively.
-
-### Wireframes
