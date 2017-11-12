@@ -23,7 +23,7 @@ Risk High-Medium-Low.
 
 |  | Main Capability|Capability Description |Risk Description|Risks Level|
 |---|--------------------|----------------------|----------|-----------|
-|1|Log In|Volunteers  can login to the system with permissions||High|
+|1|Log In |Volunteers  can login to the system with permissions<br> the needy can login to the system ||High|
 |2|Register to the system|Volunteers members need to be able to register to the system and get their permissions||High|
 |3|send a category of assistance in Real Time |Every needy person chooses a category of assistance to which he is in need and this is sent in real time to the relevant volunteers.||High|
 |4|send in Real Time Location|Each needy updates a real-time address from the event. The application should inform the volunteers about the location of the event up to about 30-60 seconds.||High|
