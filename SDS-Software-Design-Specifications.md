@@ -101,17 +101,17 @@ our collections(~) and documents(-) will be as followed:<br>
 
 
 ### Non-functional Requirements
- *Admin create Users.
+*Admin create Users.
 
- *Simple intuitive design.
+*Simple intuitive design.
 
- *Web platform.
+*Web platform.
 
- *Response time.
+*Response time.
 
- *Documentation.
+*Documentation.
 
- *Extensibility (adding features, and carry-forward of customizations at next major version upgrade).
+*Extensibility (adding features, and carry-forward of customizations at next major version upgrade).
 
 
 ### Initial Test Plan (optional)
