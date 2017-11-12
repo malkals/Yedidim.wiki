@@ -5,7 +5,9 @@ Application for 'YEDIDIM' Organization. This organization maintains a network of
 
 
 ## Installation
+Important note: the volunteer's app  made for people who got permission to be in 'YEDIDIM' volunteer's group. They know the goals of the organisation and the app goal.
 
+This is a android application, so nothing need to be installed,except the application. To use the application, you will need an account (free, issued by 'YEDIDIM'  members ) to log in (that corresponds to Gmail). The application is password protected and only the YEDIDIM's members  will have access to that YEDIDIM's application.
 
 
 # Volunteer application
