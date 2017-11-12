@@ -40,7 +40,8 @@ Risk High-Medium-Low.
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 ### Deployment Diagrams
 ### CRC Cards & class Diagram
-![crc cards](https://github.com/malkals/Yedidim/blob/master/Crc%20cards-page-0.jpg)![](https://github.com/malkals/Yedidim/blob/master/Crc%20cards-page-1.jpg)
+![crc cards](https://github.com/malkals/Yedidim/blob/master/Crc%20cards-page-0.jpg)
+![crc cards](https://github.com/malkals/Yedidim/blob/master/Crc%20cards-page-1.jpg)
 ###  Class Diagrams
 ### Behavior : Sequence and/or State Diagrams
 
