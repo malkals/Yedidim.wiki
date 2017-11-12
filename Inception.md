@@ -29,7 +29,8 @@ they will be able to contact one another, get information about events that happ
 |5|Final examination of the final product with the organization of the association|1 week|
 
 # Risk Management
-reasonability from 1 (very low) to 3 (very high).<br> Severity  High-Medium-Low.
+reasonability from 1 (very low) to 3 (very high).<br> Severity  High-Medium-Low.<br>
+
 | # | Risk| Severity  | Response |reasonability|
 |---|------------|-------------|------------|-----|
 |  1|  High demand from the client |  High  | Having a demand meeting from the beginning so we will be on the same level What can't be done by us we will notify immediately.|1|
