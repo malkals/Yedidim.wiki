@@ -9,7 +9,7 @@ Important note: the volunteer's app  made for people who got permission to be in
 
 This is a android application, so nothing need to be installed,except the application. <br>
 **for the Volunteer**:<br>
-To use the application, you will need an account (free, issued by 'YEDIDIM'  members ) to log in. The application is password protected and only the YEDIDIM's members  will have access to that YEDIDIM's application.
+To use the application, you will need an account (free, issued by 'YEDIDIM'  members ) to log in. The application is password protected and only the YEDIDIM's members  will have access to that YEDIDIM's application.<br>
 **for the needy**:<br>
 To use the application, you will need an account (free, issued by 'YEDIDIM'  members ) to log in. The application is password protected .
 
