@@ -49,6 +49,7 @@ Risk High-Medium-Low.
 ### Behavior : Sequence and/or State Diagrams
 
 ![sequence Diagram](https://github.com/malkals/Yedidim/blob/master/sequence%20diagram.png)
+![sequence Diagram](https://github.com/malkals/Yedidim/blob/master/uml2.png)
 ### Persistence
 The data will be stored in firebase's  Cloud Firestore DB which will allow us the  realtime fact we need,
 the Data model In Cloud Firestore is collections and documents, the unit of storage is the document. A document is a lightweight record that contains fields, which map to values. Each document is identified by a name.Documents live in collections, which are simply containers for documents.<br>
