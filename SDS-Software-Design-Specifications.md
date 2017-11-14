@@ -38,13 +38,14 @@ Risk High-Medium-Low.
 * [user manual](https://github.com/malkals/Yedidim/wiki/User-Interface-Prototype)
 
 ## UML modeling
-### [Class Diagram](https://github.com/malkals/Yedidim/wiki/Inception#class-diagram)
+
 
 ### Deployment Diagrams
 ![](https://github.com/malkals/Yedidim/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png)
-### CRC Cards & class Diagram
+### CRC Cards 
 ![crc cards](https://github.com/malkals/Yedidim/blob/master/Crc%20cards-page-0.jpg)
 ![crc cards](https://github.com/malkals/Yedidim/blob/master/Crc%20cards-page-1.jpg)
+### [Class Diagram](https://github.com/malkals/Yedidim/wiki/Inception#class-diagram)
 
 ### Behavior : Sequence Diagrams
 Needy asks for help:
