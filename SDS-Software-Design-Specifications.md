@@ -46,9 +46,10 @@ Risk High-Medium-Low.
 ![crc cards](https://github.com/malkals/Yedidim/blob/master/Crc%20cards-page-0.jpg)
 ![crc cards](https://github.com/malkals/Yedidim/blob/master/Crc%20cards-page-1.jpg)
 ###  Class Diagrams
-### Behavior : Sequence and/or State Diagrams
-
+### Behavior : Sequence Diagrams
+Needy asks for help:
 ![sequence Diagram](https://github.com/malkals/Yedidim/blob/master/sequence%20diagram.png)
+Volunteer adds a profession to his skills list
 ![sequence Diagram](https://github.com/malkals/Yedidim/blob/master/uml2.png)
 ### Persistence
 The data will be stored in firebase's  Cloud Firestore DB which will allow us the  realtime fact we need,
