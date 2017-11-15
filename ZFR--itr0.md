@@ -2,10 +2,10 @@
 
 *  learn Development needed tools/language fundamentals.
 *  Products outline.
+*  List of demands and user stories 
 *  Create initial server.
-*  login / register
-*  divide work into iterations
-*  Web App Screen
+*  Divide work into iterations
+*  Application Screen
 
 # volunteer's App Screen
 
