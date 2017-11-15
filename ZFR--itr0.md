@@ -31,4 +31,7 @@ The main idea in the needy application contains:
 
 # Documentation
 
-Documentation of Relevant links
+Documentation of Relevant links:
+[SRS](https://github.com/malkals/Yedidim/wiki/SRS--software-requirements-specifications)
+[SDS](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications)
+[User Manual](https://github.com/malkals/Yedidim/wiki/User-Interface-Prototype)
