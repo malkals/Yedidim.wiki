@@ -1,9 +1,9 @@
 # Iteration Goals
 
-*  learn Development needed tools/language fundamentals.
+*  Learn Development needed tools/language fundamentals.
 *  Products outline.
 *  List of demands and user stories 
-*  Create initial server.
+*  Preliminary documentation.
 *  Divide work into iterations
 *  Application Screen
 
