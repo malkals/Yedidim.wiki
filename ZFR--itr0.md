@@ -1,7 +1,7 @@
 # Iteration Goals
 
 *  learn Development needed tools/language fundamentals.
-*  Products outline (skelaton).
+*  Products outline.
 *  Create initial server.
 *  login / register
 *  divide work into iterations
@@ -23,3 +23,5 @@ The main idea in the needy application contains:
 3. Request for help
 4. Locating a place
 5. Confirmation of handling of the request
+
+# Task Management
