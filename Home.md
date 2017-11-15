@@ -14,7 +14,7 @@ The main idea in the volunteers application contains:
 1. Login
 2. Home Page
 3. status change
-4. When a call is received - exit confirmation or rejection
+4. Receiving a call / rejecting a call
 
 # needy's App Screen
 The main idea in the needy application contains:
