@@ -18,3 +18,8 @@ The main idea in the volunteers application contains:
 
 # needy's App Screen
 The main idea in the needy application contains:
+1. Login
+2. Home Page
+3. Request for help
+4. Locating a place
+5. Confirmation of handling of the request
