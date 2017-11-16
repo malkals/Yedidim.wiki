@@ -36,7 +36,18 @@ Documentation of Relevant links:<br><br>
 [SRS](https://github.com/malkals/Yedidim/wiki/SRS--software-requirements-specifications)<br><br>
 [SDS](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications)<br><br>
 [User Manual](https://github.com/malkals/Yedidim/wiki/User-Interface-Prototype)<br><br>
+# Meeting Summaries
 
+
+
+
+
+
+
+# Process, Methods & Tools
+* Visual Studio Code.
+* Firebase Database.
+* Angular.
 
 # Next iteration 1 MVP
 
