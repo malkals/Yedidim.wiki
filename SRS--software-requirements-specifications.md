@@ -23,7 +23,7 @@
 
 ## [User Stories](https://github.com/malkals/Yedidim/wiki/User-Stories) 
 
-## [Other / Non-functional Requirements]()
+
 
 ## [Environmental Requirements](https://github.com/malkals/Yedidim/wiki/Environmental-Requirements) includes:
 
