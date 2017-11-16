@@ -7,6 +7,14 @@
 *  Divide work into iterations
 *  Application Screen
 
+# Team Roles
+Shira : Scrum Master - Responsible for monitoring the product development process, ensuring that the development processes are performed as required. 
+Aviya : Responsible for the database. 
+Riki : Responsible for the software development. 
+Malky and Bat-Sheva : Responsible for the server side development and QA/testing. 
+Sara: Responsible for research and design. 
+
+Besides of the primary team roles the team is dynamic. tasks will be executed via the issues system as needed
 # User's App Screen
 
 The main idea in the application contains:
@@ -28,6 +36,27 @@ The main idea in the application contains:
 # Task Management
 
 [Main task board](https://github.com/malkals/Yedidim/projects/1)<br>
+
+
+# Prototype
+
+Prototype status:
+
+the prototype includes the initial design.
+
+it includes:
+
+* login menu
+* user menu
+
+it NOT includes:
+
+* functionality
+* database
+
+Link to prototype- כאן צריך להיות לינק לאפליקציה שניצור באנגולר
+אפשר גם להוסיף צילום מסך
+
 
 
 
