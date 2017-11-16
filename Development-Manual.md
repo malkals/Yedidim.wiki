@@ -15,12 +15,14 @@ It is highly recommended to work with local host  to check the changes before co
 * Import the Data Base to your local host.
 
 
-For any issues and technical support, you can contact us with the contact information on the next page:<br> 
-[team page](https://github.com/malkals/Yedidim/wiki/Team-page)
 ## New Version
 Every version of the application will be numbered as X.Y
 
 * X - The number of the version.
 * Y - The number of the fixed bugs update.
- ## Bug List
+
+## Technical Support and Bugs
+For any issues and technical support, you can contact us with the contact information on the next page:<br> 
+[team page](https://github.com/malkals/Yedidim/wiki/Team-page)
+ ## Bug List??
 ## To add
