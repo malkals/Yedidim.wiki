@@ -5,7 +5,7 @@
 *  List of demands and user stories 
 *  Preliminary documentation.
 *  Divide work into iterations
-*  Application Screen
+*  Application Screen & Prototype
 
 # Team Roles
  **Shira** : Scrum Master - Responsible for monitoring the product development process, ensuring that the development processes are performed as required. <br>
