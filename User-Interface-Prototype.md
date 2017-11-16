@@ -11,14 +11,16 @@ This is a android application, so nothing need to be installed,except the applic
 **for the Volunteer**:<br>
 To use the application, you will need an account (free, issued by 'YEDIDIM'  members ) to log in. The application is password protected and only the YEDIDIM's members  will have access to that YEDIDIM's application.<br>
 **for the needy**:<br>
-To use the application, you will need an account (free, issued by 'YEDIDIM'  members ) to log in. The application is password protected .
+To use the application, you will need an account (free, issued by 'YEDIDIM'  members ) to log in. The application is password protected .<br>
 
 # How to use:
-**Volunteer:**
-First, you need to choose his area of ​​specialization.
-Alerts on cases that require your assistance will be sent to you according to the requests received in the system and match your location and professional classification. You must confirm your arrival at the event or reject the call.
-**Needy:**
-
+**Volunteer:**<br>
+First, you need to choose his area of ​​specialization.<br>
+Alerts on cases that require your assistance will be sent to you according to the requests received in the system and match your location and professional classification. You must confirm your arrival at the event or reject the call.<br>
+**Needy:**<br>
+If you'd like to call for assistance, once you're signed in, select the aid category and your exact location and click "Submit Request."<br>
+After your request for assistance is confirmed in the cave, you will be sent a confirmation message containing details about the estimated time of arrival from the aid submission.<br>
+Once the volunteer has arrived, you will need to confirm his or her arrival.<br>
 # Volunteer application
 ![1](https://github.com/malkals/Yedidim/blob/master/1.png)
 <br/>
