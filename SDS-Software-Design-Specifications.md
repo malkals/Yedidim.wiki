@@ -35,7 +35,8 @@ Risk High-Medium-Low.
 
 ## Related Documentation
 * [Risk Management](https://github.com/malkals/Yedidim/wiki/Inception#risk-management)
-* [user manual](https://github.com/malkals/Yedidim/wiki/User-Interface-Prototype)
+* [Prototype](https://github.com/malkals/Yedidim/wiki/User-Interface-Prototype)
+* [user manual](https://github.com/malkals/Yedidim/wiki/User-Manual)
 
 ## UML modeling
 
