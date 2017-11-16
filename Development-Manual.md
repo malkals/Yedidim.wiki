@@ -3,7 +3,7 @@ The code will be on your github page. For an explanation please contact the proj
 ##  Project lisence
 Our code is an open source code with copyrights to JCE.
 ##  Labieres & Files
-# Compilation
+## Compilation
 The code is ready for running and don't need any compilation. Just enter the URL and use the application.<br>
 If any change in the code was made, go to command line and type $ ng serve. Check the changes at http://localhost:4200 as any other Angular application.<br>
 Make sure that Angular is installed in your computer.
