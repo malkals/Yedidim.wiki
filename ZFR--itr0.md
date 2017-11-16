@@ -7,17 +7,18 @@
 *  Divide work into iterations
 *  Application Screen
 
-# volunteer's App Screen
+# User's App Screen
 
-The main idea in the volunteers application contains:
+The main idea in the application contains:
+### Screens for the volunteer:
 
 1. Login
 2. Home Page
-3. status change
+3. change status
 4. Receiving a call / rejecting a call
 
-# needy's App Screen
-The main idea in the needy application contains:
+
+### Screens for the needy:
 1. Login
 2. Home Page
 3. Request for help
@@ -36,6 +37,7 @@ Documentation of Relevant links:<br><br>
 [SRS](https://github.com/malkals/Yedidim/wiki/SRS--software-requirements-specifications)<br><br>
 [SDS](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications)<br><br>
 [User Manual](https://github.com/malkals/Yedidim/wiki/User-Interface-Prototype)<br><br>
+
 # Meeting Summaries
 
 
