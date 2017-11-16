@@ -22,7 +22,11 @@ If you'd like to call for assistance, once you're signed in, select the aid cate
 After your request for assistance is confirmed in the cave, you will be sent a confirmation message containing details about the estimated time of arrival from the aid submission.<br>
 Once the volunteer has arrived, you will need to confirm his or her arrival.<br>
 
+# [User Interface Prototype](https://github.com/malkals/Yedidim/wiki/User-Interface-Prototype)
+
 # Fault reporting
 In case of malfunction please contact us for help at
 yedidim_con@gmail.com
+
+
 
