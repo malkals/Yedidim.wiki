@@ -13,6 +13,12 @@ To use the application, you will need an account (free, issued by 'YEDIDIM'  mem
 **for the needy**:<br>
 To use the application, you will need an account (free, issued by 'YEDIDIM'  members ) to log in. The application is password protected .
 
+# How to use:
+**Volunteer:**
+First, you need to choose his area of ​​specialization.
+Alerts on cases that require your assistance will be sent to you according to the requests received in the system and match your location and professional classification. You must confirm your arrival at the event or reject the call.
+**Needy:**
+
 # Volunteer application
 ![1](https://github.com/malkals/Yedidim/blob/master/1.png)
 <br/>
