@@ -8,11 +8,11 @@
 *  Application Screen
 
 # Team Roles
-Shira : Scrum Master - Responsible for monitoring the product development process, ensuring that the development processes are performed as required. 
-Aviya : Responsible for the database. 
-Riki : Responsible for the software development. 
-Malky and Bat-Sheva : Responsible for the server side development and QA/testing. 
-Sara: Responsible for research and design. 
+Shira : Scrum Master - Responsible for monitoring the product development process, ensuring that the development processes are performed as required. <br>
+Aviya : Responsible for the database. <br>
+Riki : Responsible for the software development. <br>
+Malky and Bat-Sheva : Responsible for the server side development and QA/testing. <br>
+Sara: Responsible for research and design. <br>
 
 Besides of the primary team roles the team is dynamic. tasks will be executed via the issues system as needed
 # User's App Screen
