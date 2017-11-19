@@ -41,7 +41,19 @@ The main idea in the application contains:
 *  
 *  
 *  
-
+### Iteration 2:
+*  
+*  
+*  
+*
+### Iteration 3:
+*  
+*  
+*  
+### Iteration 4:
+*  
+* 
+*  
 [Main task board](https://github.com/malkals/Yedidim/projects/1)<br>
 
 
