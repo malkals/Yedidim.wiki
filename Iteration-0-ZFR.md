@@ -103,8 +103,7 @@ Documentation of Relevant links:<br><br>
 # Process, Methods & Tools
 * Visual Studio Code.
 * Firebase Database.
-* Angular.
-</br>
+* Angular.<br><br>
 [our app](https://meuprojeto-1068c.firebaseapp.com/)
 
 # [Next iteration 1 MVP](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP)
