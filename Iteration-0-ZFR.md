@@ -36,9 +36,9 @@ The main idea in the application contains:
 
 # Task Management
 
-
-### Total Estimation
 [Main task board](https://github.com/malkals/Yedidim/projects/1)<br>
+### Total Estimation
+
 # Properties List
 [ Product Backlog](https://github.com/malkals/Yedidim/issues)
 
