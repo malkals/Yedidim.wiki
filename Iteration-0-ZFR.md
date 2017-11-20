@@ -39,7 +39,8 @@ The main idea in the application contains:
 
 ### Total Estimation
 [Main task board](https://github.com/malkals/Yedidim/projects/1)<br>
-
+# Properties List
+[ Product Backlog](https://github.com/malkals/Yedidim/issues)
 
 # Prototype
 
