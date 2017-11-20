@@ -35,26 +35,26 @@ The main idea in the application contains:
 5. Confirmation of handling of the request
 
 # Task Management
-### Iteration 1: Classes, Database and basic screens
-20/11/2017 - 03/12/2017
+## Iteration 1: Classes, Database and basic screens
+### 20/11/2017 - 03/12/2017
 *  
 *  
 *  
 *  
 *  
-### Iteration 2:
-04/12/2017 - 17/12/2017
+## Iteration 2:
+### 04/12/2017 - 17/12/2017
 *  
 *  
 *  
 *
-### Iteration 3:
-18/12/2017-31/12/2017
+## Iteration 3:
+### 18/12/2017-31/12/2017
 *  
 *  
 *  
-### Iteration 4:
-01/01/2017-14/01/2017
+## Iteration 4:
+### 01/01/2017-14/01/2017
 *  
 * 
 *  
