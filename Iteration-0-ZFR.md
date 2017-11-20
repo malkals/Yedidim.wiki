@@ -69,6 +69,11 @@ Documentation of Relevant links:<br><br>
 [User Manual](https://github.com/malkals/Yedidim/wiki/User-Manual)<br><br>
 [Development Manual](https://github.com/malkals/Yedidim/wiki/Development-Manual)<br><br>
 # Meeting Summaries
+In this session we distribute roles of team members, and open a progress table to track project tasks.<br> 
+we decided to meet with the client in order to continue the work on the project.<br> 
+During our last meeting with the client, we showed our SRS document and system prototype based on the first meeting we had.<br> We discussed the requirements and decided together to focus on the mobile application. <br>
+We focus and manufacture the application by knowing the encounter with the client.<br>
+ Mobile applications for volunteer staff and needy
 
 
 
