@@ -38,7 +38,6 @@ The main idea in the application contains:
 
 [Main task board](https://github.com/malkals/Yedidim/projects/1)<br><br>
 [milestone](https://github.com/malkals/Yedidim/milestones)<br>
-### Total Estimation
 
 # Properties List
 [ Product Backlog](https://github.com/malkals/Yedidim/issues)
