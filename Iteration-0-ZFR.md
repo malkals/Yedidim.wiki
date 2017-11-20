@@ -37,6 +37,7 @@ The main idea in the application contains:
 # Task Management
 
 [Main task board](https://github.com/malkals/Yedidim/projects/1)<br>
+[milestone](https://github.com/malkals/Yedidim/milestones)<br>
 ### Total Estimation
 
 # Properties List
