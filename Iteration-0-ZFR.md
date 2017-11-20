@@ -14,7 +14,7 @@
 **Riki** : Responsible for the software development. <br>
 **Malky and Bat-Sheva** : Responsible for the server side development and QA/testing. <br>
 **Sara**: Responsible for research and design. <br>
- #  מי שלא נראה לה שתחליף , זה רק בשביל המסמך
+
 Besides of the primary team roles the team is dynamic. tasks will be executed via the issues system as needed
 # User's App Screen
 
