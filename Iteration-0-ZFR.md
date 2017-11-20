@@ -35,29 +35,7 @@ The main idea in the application contains:
 5. Confirmation of handling of the request
 
 # Task Management
-## Iteration 1: Classes, Database and basic screens
-### 20/11/2017 - 03/12/2017
-*  
-*  
-*  
-*  
-*  
-## Iteration 2:Basic functionality
-### 04/12/2017 - 17/12/2017
-*  
-*  
-*  
-*
-## Iteration 3:Advanced functionality
-### 18/12/2017-31/12/2017
-*  
-*  
-*  
-## Iteration 4: Finishes and bug handling
-### 01/01/2017-14/01/2017
-*  
-* 
-*  
+
 
 ### Total Estimation
 [Main task board](https://github.com/malkals/Yedidim/projects/1)<br>
