@@ -42,22 +42,24 @@ The main idea in the application contains:
 *  
 *  
 *  
-## Iteration 2:
+## Iteration 2:Basic functionality
 ### 04/12/2017 - 17/12/2017
 *  
 *  
 *  
 *
-## Iteration 3:
+## Iteration 3:Advanced functionality
 ### 18/12/2017-31/12/2017
 *  
 *  
 *  
-## Iteration 4:
+## Iteration 4: Finishes and bug handling
 ### 01/01/2017-14/01/2017
 *  
 * 
 *  
+
+### Total Estimation
 [Main task board](https://github.com/malkals/Yedidim/projects/1)<br>
 
 
