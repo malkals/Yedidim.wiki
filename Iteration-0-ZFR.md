@@ -77,6 +77,8 @@ Documentation of Relevant links:<br><br>
 # Process, Methods & Tools
 * Visual Studio Code.
 * Firebase Database.
+* node.js.
+* bootstrap.
 * Angular.<br><br>
 [our app](https://meuprojeto-1068c.firebaseapp.com/)
 
