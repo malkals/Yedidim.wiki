@@ -57,10 +57,6 @@ it NOT includes:
 * functionality
 * database
 
-Link to prototype- כאן צריך להיות לינק לאפליקציה שניצור באנגולר
-אפשר גם להוסיף צילום מסך
-
-
 
 
 # Documentation
