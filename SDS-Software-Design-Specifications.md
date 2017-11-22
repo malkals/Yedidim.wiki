@@ -1,4 +1,20 @@
 # SDS-Software Design Specifications
+
+## Table of contents:
+1. [Introduction Document Goals](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#introduction-document-goals) <br>
+2. [Main goals](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#main-goals) <br>
+3. [Main ProductRelated Documentation Features & Capabilities](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#main-product-features--capabilities) <br>
+4. [Related Documentation](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#related-documentation)
+5. [UML Modeling](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#uml-modeling)
+    * [Deployment Diagrams](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#deployment-diagrams)
+    * [CRC Cards](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#crc-cards)
+    * [Class Diagrams](https://github.com/malkals/Yedidim/wiki/Inception#class-diagram)
+    * [Sequence Diagrams](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#behavior--sequence-diagrams)
+6. [Persistence](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#persistence)
+7. [Non-functional Requirements](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#non-functional-requirements)
+8. [Initial Test Plan ](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#initial-test-plan-optional)
+
+
 ## Introduction Document Goals
 The main purpose of the design document is to simplize the software architecture and spliting it into technical methods in order to start the developing iterations. this process is done by connecting between the different layers - database, logic, users, GUI interface.<br>
 This document will describe in detail the software architecture and design of the project native application.The document we will describe the structure of the various classes.This document will provide several views of the system design to facilitate communication and understanding of the system. He intends to capture and pass on the significant architectural and design decisions made for this project.<br>
