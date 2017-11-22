@@ -12,7 +12,7 @@
     * [Sequence Diagrams](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#behavior--sequence-diagrams)
 6. [Persistence](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#persistence)
 7. [Non-functional Requirements](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#non-functional-requirements)
-8. [Security]()
+8. [Security](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#security)
 9. [Initial Test Plan ](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#initial-test-plan-optional)
 
 
