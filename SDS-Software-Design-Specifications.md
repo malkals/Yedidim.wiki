@@ -12,7 +12,8 @@
     * [Sequence Diagrams](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#behavior--sequence-diagrams)
 6. [Persistence](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#persistence)
 7. [Non-functional Requirements](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#non-functional-requirements)
-8. [Initial Test Plan ](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#initial-test-plan-optional)
+8. [Security]()
+9. [Initial Test Plan ](https://github.com/malkals/Yedidim/wiki/SDS-Software-Design-Specifications#initial-test-plan-optional)
 
 
 ## Introduction Document Goals
@@ -128,6 +129,8 @@ our collections(~) and documents(-) will be as followed:<br>
 * Response time.
 * Documentation.
 * Extensibility (adding features, and carry-forward of customizations at next major version upgrade).
+
+### Security
 
 
 ### Initial Test Plan (optional)
