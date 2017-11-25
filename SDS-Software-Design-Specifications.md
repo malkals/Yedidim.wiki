@@ -132,6 +132,7 @@ our collections(~) and documents(-) will be as followed:<br>
 * Extensibility (adding features, and carry-forward of customizations at next major version upgrade).
 
 ### Security
+Security: Login required by the volunteer and based on authentication from a service-based mail server from Google.
 
 
 ### Initial Test Plan (optional)
