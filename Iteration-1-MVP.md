@@ -1,7 +1,7 @@
 # Table of Contents
-1. Iteration1
-2. Team Goals
-3. Task Management
+1. [Iteration 1](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#iteration1)
+2. [Team Goals](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#team-goals)
+3. [Task Management](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#task-management)
 # Iteration1:
 
 At this Iteration we would have a prototype software complete. The prototype software would:
