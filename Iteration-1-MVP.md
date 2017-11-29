@@ -6,9 +6,11 @@
 
 At this Iteration we would have a prototype software complete. The prototype software would:
 
-* user Authentication - the login page
-* Report about event page
-* Setting profile page
+* volunteer Authentication
+* neddys request help page
+* volunteer sign up
+* edit volunteer profile
+
 
 
 # Screenshots
