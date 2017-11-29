@@ -5,7 +5,7 @@
 # Iteration1:
 
 At this Iteration we would have a prototype software complete. The prototype software would:
-
+* home page
 * volunteer Authentication
 * neddys request help page
 * volunteer sign up
