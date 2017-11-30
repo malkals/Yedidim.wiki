@@ -59,7 +59,7 @@ we will share our code via github.
 We will work by [google's](https://google.github.io/styleguide/javascriptguide.xml) coding conventions.
 
 # class diagram:
-![](https://github.com/malkals/Yedidim/blob/master/class%20.pdf)
+![](https://github.com/malkals/Yedidim/blob/master/img22.jpg)
 
 
 
