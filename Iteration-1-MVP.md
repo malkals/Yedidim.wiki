@@ -15,7 +15,7 @@ At this Iteration we would have a prototype software complete. The prototype sof
 
 # Screenshots
 ![1](https://github.com/malkals/Yedidim/blob/master/first-page.png)
-![1](https://github.com/malkals/Yedidim/blob/master/login-page.png)
+![2](https://github.com/malkals/Yedidim/blob/master/login-page.png)
 
 # Team goals:
 
