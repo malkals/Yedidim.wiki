@@ -38,7 +38,7 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 
 # Main Tasks panel
 ### at the beggining of Iteration 1:
-
+![](https://github.com/malkals/Yedidim/blob/master/33.png)
 ### at the end Iteration 1: 
 ![](https://github.com/malkals/Yedidim/blob/master/11.png)
 # Meeting Summaries
