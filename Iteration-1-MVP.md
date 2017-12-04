@@ -32,11 +32,12 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 
 ### at the end Iteration 1: 
 # Meeting Summaries
-
 After a meeting with the organization, we received feedback from them that the project is progressing in the right way and they are satisfied, we make sure to update them once a few days about changes and content development that are carried out in the application
 # Retrospective
-
 We have added and improved functions that contained bugs. In addition, we have added new components and the application has a broader meaning than the past. We renovated documents that lacked information and detailed what was happening behind the scenes.
+# Iteration Conclusions
+We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application. For more questions, please contact our team page.
+
 # Next iteration 2
 
 [Go To The Iteration 2](https://github.com/malkals/Yedidim/blob/master)
