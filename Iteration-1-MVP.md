@@ -11,7 +11,7 @@ At this Iteration we would have a prototype software complete. The prototype sof
 * volunteer sign up
 * edit volunteer profile
 
-[yedidim-app](https://yedidim-project.firebaseapp.com/first-page)
+[yedidim-app](https://www.google.com/url?q=https%3A%2F%2Fyedidim-project.firebaseapp.com&sa=D&sntz=1&usg=AFQjCNHjDZp9NaIdjJHbsevz167z66aTtw)
 
 # Screenshots
 ![1](https://github.com/malkals/Yedidim/blob/master/first-page.png)
