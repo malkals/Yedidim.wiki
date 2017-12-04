@@ -1,4 +1,4 @@
-The purpose of this round is to implement key functionality for the client side.
+The purpose of this iteration is to implement key functionality for the client side.
 # Role holders
 
 
@@ -12,3 +12,25 @@ The purpose of this round is to implement key functionality for the client side.
 Responsible: Aviya.
 Estimated time: two weeks.
 [https://github.com/angular/angularfire2/blob/master/docs/auth/getting-started.md](https://github.com/angular/angularfire2/blob/master/docs/auth/getting-started.md)
+#### DB Writing
+This responsibility includes understanding of the system structure. Setting tables. And API for them.
+Responsible: Malky.
+Estimated time: two weeks.
+
+### Tests:
+Log in using your username and password
+
+Login failure due to lack of authentication
+
+New customer registration (currently without approval - everyone can register)
+
+Another entrance and good luck
+### Client functionality
+#### volunteer:
+Login to register
+Entrance to volunteerism
+Login to change status
+#### needy:
+Sign in for help
+# Task status information:
+# Iteration Summary:
