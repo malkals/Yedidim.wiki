@@ -38,6 +38,8 @@ We have added and improved functions that contained bugs. In addition, we have a
 # Iteration Conclusions
 We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application. For more questions, please contact our team page.
 
+# Process, Methods & Tools
+In order to enable registration we have made use of Firebase
 # Next iteration 2
 
 [Go To The Iteration 2](https://github.com/malkals/Yedidim/blob/master)
