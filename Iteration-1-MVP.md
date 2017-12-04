@@ -31,6 +31,9 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 ### at the beggining of Iteration 1:
 
 ### at the end Iteration 1: 
+# Meeting Summaries
+
+After a meeting with the organization, we received feedback from them that the project is progressing in the right way and they are satisfied, we make sure to update them once a few days about changes and content development that are carried out in the application
 # Next iteration 2
 
 [Go To The Iteration 2](https://github.com/malkals/Yedidim/blob/master)
