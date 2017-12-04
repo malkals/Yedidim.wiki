@@ -3,11 +3,11 @@
 2. [Screenshots](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#screenshots)
 3. [Team Goals](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#team-goals)
 4. [Task Management](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#task-management)
-5. [Main Tasks panel](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#main-Tasks-panel)
-6. [Meeting Summaries](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#meeting-Summaries)
+5. [Main Tasks panel](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#main-tasks-panel)
+6. [Meeting Summaries](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#meeting-summaries)
 7. [Retrospective](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#retrospective)
-8. [Iteration Conclusions](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#iteration-Conclusions)
-9. [Next iteration 2](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#Next-iteration-2)
+8. [Iteration Conclusions](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#iteration-conclusions)
+9. [Next iteration 2](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#next-iteration-2)
 
 
 # Iteration1:
