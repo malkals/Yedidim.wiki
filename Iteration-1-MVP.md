@@ -27,6 +27,10 @@ Each team member has a task in this iteration, so that the tasks are properly di
 
 in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<br>
 [Main task board](https://github.com/malkals/Yedidim/projects/1)
+# Main Tasks panel
+### at the beggining of Iteration 1:
+
+#### at the end Iteration 1: 
 # Next iteration 2
 
 [Go To The Iteration 2](https://github.com/malkals/Yedidim/blob/master)
