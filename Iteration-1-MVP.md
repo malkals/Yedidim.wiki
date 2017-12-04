@@ -44,9 +44,11 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 After a meeting with the organization, we received feedback from them that the project is progressing in the right way and they are satisfied, we make sure to update them once a few days about changes and content development that are carried out in the application
 
 # Retrospective
+The product contains a well-connected basic structure which includes preparation for dynamic presentation by users.
 We have added and improved functions that contained bugs. In addition, we have added new components and the application has a broader meaning than the past. We renovated documents that lacked information and detailed what was happening behind the scenes.
 
 #### Process, Methods & Tools
+Code is effective by using new ANGULAR2 tools
 We used Visual Studio Code as our main developing environment. Each of us written his code on his own local machine while we performed the actual merging, building and compiling on a single machine.
 In addition, we have learned how to connect the database and how to work with this new environment and language.
 In order to enable registration we have made use of Firebase
