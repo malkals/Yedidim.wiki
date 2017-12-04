@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Iteration 1](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#iteration1)
-2. [Screenshots](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#iteration1)
+2. [Screenshots](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#Screenshots)
 3. [Team Goals](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#team-goals)
 4. [Task Management](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#task-management)
 5. [Main Tasks panel](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP#MainTaskspanel)
