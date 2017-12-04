@@ -35,11 +35,16 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 After a meeting with the organization, we received feedback from them that the project is progressing in the right way and they are satisfied, we make sure to update them once a few days about changes and content development that are carried out in the application
 # Retrospective
 We have added and improved functions that contained bugs. In addition, we have added new components and the application has a broader meaning than the past. We renovated documents that lacked information and detailed what was happening behind the scenes.
+
+#### Process, Methods & Tools
+We used Visual Studio Code as our main developing environment. Each of us written his code on his own local machine while we performed the actual merging, building and compiling on a single machine.
+In addition, we have learned how to connect the database and how to work with this new environment and language.
+In order to enable registration we have made use of Firebase
+
 # Iteration Conclusions
 We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application. For more questions, please contact our team page.
 
-# Process, Methods & Tools
-In order to enable registration we have made use of Firebase
+
 # Next iteration 2
 
 [Go To The Iteration 2](https://github.com/malkals/Yedidim/blob/master)
