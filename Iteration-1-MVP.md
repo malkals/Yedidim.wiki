@@ -11,7 +11,7 @@ At this Iteration we would have a prototype software complete. The prototype sof
 * volunteer sign up
 * edit volunteer profile
 
-קישור לגרסת הרצה של המוצר.
+[yedidim-app](https://yedidim-project.firebaseapp.com/first-page)
 
 # Screenshots
 ![1](https://github.com/malkals/Yedidim/blob/master/first-page.png)
