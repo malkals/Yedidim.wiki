@@ -12,7 +12,7 @@
 
 # Iteration1:
 
-At this Iteration we would have a prototype software complete. The prototype software would:
+At this Iteration we would have a prototype software complete. The prototype software would include:
 * home page
 * volunteer Authentication
 * neddys request help page
