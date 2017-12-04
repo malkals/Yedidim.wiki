@@ -34,6 +34,9 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 # Meeting Summaries
 
 After a meeting with the organization, we received feedback from them that the project is progressing in the right way and they are satisfied, we make sure to update them once a few days about changes and content development that are carried out in the application
+# Retrospective
+
+We have added and improved functions that contained bugs. In addition, we have added new components and the application has a broader meaning than the past. We renovated documents that lacked information and detailed what was happening behind the scenes.
 # Next iteration 2
 
 [Go To The Iteration 2](https://github.com/malkals/Yedidim/blob/master)
