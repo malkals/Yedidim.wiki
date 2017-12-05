@@ -1,8 +1,5 @@
 The purpose of this iteration is to implement key functionality for the client side.
-# Role holders
-
-
-# Functionality
+# In next iteration:
 #### login page:
 * Design
 * Functionality of Autentation by the FIREBASE user pool
