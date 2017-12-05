@@ -29,5 +29,4 @@ Entrance to volunteerism
 Login to change status
 #### needy:
 Sign in for help
-# Task status information:
-# Iteration Summary:
+
