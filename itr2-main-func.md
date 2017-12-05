@@ -5,13 +5,13 @@ The purpose of this iteration is to implement key functionality for the client s
 * Functionality of Autentation by the FIREBASE user pool
 * Updating mouduls affected by system entry. Such as variable display, etc.
 * Adding new customers.
-* Unauthorized default page.
-Responsible: Aviya.
+* Unauthorized default page.<br>
+Responsible: Riki.<br>
 Estimated time: two weeks.
 [https://github.com/angular/angularfire2/blob/master/docs/auth/getting-started.md](https://github.com/angular/angularfire2/blob/master/docs/auth/getting-started.md)
 #### DB Writing
-This responsibility includes understanding of the system structure. Setting tables. And API for them.
-Responsible: Malky.
+This responsibility includes understanding of the system structure. Setting tables. And API for them.<br>
+Responsible: Malky.<br>
 Estimated time: two weeks.
 
 ### Tests:
