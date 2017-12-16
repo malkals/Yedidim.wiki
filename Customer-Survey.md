@@ -19,5 +19,5 @@
 # Tasks arising from the survey:
 | Topic  | Action required |    Responsibly  |
 | :-----------: | :-----------: |   :-----------: |
-| Content Cell  | Content Cell  |  Content Cell  |
-| Content Cell  | Content Cell  |   Content Cell  |
+| Types of users  | Learn how to verify from 3 different types of users  |  The whole team  |
+| Reliability of information  | To prevent the possibility of duplication, for example, that a needy may be able to receive assistance from one volunteer only at a particular time and place,  |  The whole team  |
