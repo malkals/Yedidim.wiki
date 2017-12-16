@@ -8,7 +8,7 @@
 
 
 # Points raised in the survey:<br>
-| 1| It is necessary to distinguish between several types of users such as - needy / existing volunteer / new volunteer. |
 | :-------------: | :-------------: |
+| 1| It is necessary to distinguish between several types of users such as - needy / existing volunteer / new volunteer. |
 | 2  | To verify the accuracy of the data so as not to create that a person in need is waiting in vain for help and vice versa  |
 | 3  | Security issues |
