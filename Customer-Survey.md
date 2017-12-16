@@ -7,8 +7,7 @@
 
 
 
-Points raised in the survey:
-<br>
+Points raised in the survey:<br>
 | 1  | It is necessary to distinguish between several types of users such as - needy / existing volunteer / new volunteer. |
 | :-------------: | :-------------: |
 | Content Cell  | Content Cell  |
