@@ -1,8 +1,8 @@
-| YEDIDIM  | :שם הפרויקט |
+| Name of project reviewed:  | YEDIDIM |
 | :-----------: | :-----------: |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
+| Customer representatives (reviewers)  | Content Cell  |
+| The date and place of the meeting | Content Cell  |
+|  Participants' names   |    Content Cell  |
 
 
 
