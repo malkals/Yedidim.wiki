@@ -21,3 +21,4 @@
 | :-----------: | :-----------: |   :-----------: |
 | Types of users  | Learn how to verify from 3 different types of users  |  The whole team  |
 | Reliability of information  | To prevent the possibility of duplication, for example, that a needy may be able to receive assistance from one volunteer only at a particular time and place,  |  The whole team  |
+| Security | Speak to Eran about the security issues and how to deal with them|   The whole team  |
