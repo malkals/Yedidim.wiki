@@ -7,7 +7,7 @@
 
 
 
-# Points raised in the survey:<br>
+# Points raised in the survey:
 | # | Problem that has arisen |
 | :-------------: | :-------------: |
 | 1| It is necessary to distinguish between several types of users such as - needy / existing volunteer / new volunteer. |
@@ -17,7 +17,7 @@
 
 
 # Tasks arising from the survey:
-| YEDIDIM  | :שם הפרויקט |
-| :-----------: | :-----------: |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Topic  | Action required |    Responsibly  |
+| :-----------: | :-----------: |   :-----------: |
+| Content Cell  | Content Cell  |  Content Cell  |
+| Content Cell  | Content Cell  |   Content Cell  |
