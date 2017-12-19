@@ -2,7 +2,8 @@
 
 # Iteration Goals
 At this Iteration we would have a////////////////////////
-
+* Open firebase project.
+* Connect between the apps and the firebase
 # Task Management
 in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<br>
 [Main task board](https://github.com/malkals/Yedidim/projects/1)
@@ -20,7 +21,10 @@ Each team member has a task in this iteration, so that the tasks are properly di
 # Meeting Summaries
 
 # Retrospective
+We performed all the iteration goals in time. The choice of Fairbase as a database for the software proved to be good.
 ### Process, Methods & Tools
-
+* Visual Studio Code.
+* SQL Database.
+* Firebase
 # next iteration-3
 [Go to itr3](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y)
