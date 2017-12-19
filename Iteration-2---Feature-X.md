@@ -7,16 +7,19 @@
 6. [Retrospective](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#retrospective)
 7. [next iteration-3](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#next-iteration-3)
 # Iteration Goals
+* To finish the routing- page
 * Create the application open page
 * Open firebase project.
 * Connect between the apps and the firebase
 * start writing DataBase
+* volunteer login using username and password 
 # Task Management
 in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<br>
 [Main task board](https://github.com/malkals/Yedidim/projects/1)
 
 # Main Tasks panel
 #### at the beggining of Iteration 2:
+
 ![](https://github.com/malkals/Yedidim/blob/master/33.png)
 
 #### at the end Iteration 2:
