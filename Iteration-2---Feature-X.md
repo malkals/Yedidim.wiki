@@ -20,10 +20,10 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 # Main Tasks panel
 #### at the beggining of Iteration 2:
 
-![](https://github.com/malkals/Yedidim/blob/master/33.png)
+![](https://github.com/malkals/Yedidim/blob/master/itr2-begin.png)
 
 #### at the end Iteration 2:
-
+![](https://github.com/malkals/Yedidim/blob/master/itr2-end.png)
 
 # Team Goal
 Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time
