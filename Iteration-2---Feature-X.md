@@ -30,7 +30,7 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time
 
 # Meeting Summaries
-
+We talk regularly with the management team "Yedidim" so they receive updates on any changes after showing our product they informed us that they are satisfied and that we will continue to work and so far all their demands are met.
 # Retrospective
 We performed all the iteration goals in time. The choice of Fairbase as a database for the software proved to be good.
 
