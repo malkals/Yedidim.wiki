@@ -33,7 +33,8 @@ Each team member has a task in this iteration, so that the tasks are properly di
 We talk regularly with the management team "Yedidim" so they receive updates on any changes after showing our product they informed us that they are satisfied and that we will continue to work and so far all their demands are met.
 # Retrospective
 We performed all the iteration goals in time. The choice of Fairbase as a database for the software proved to be good.
-
+<br>
+We started writing DataBase and inputting initial details of several volunteers. We tried to extract volunteers' data, such as username and password.
 ### Process, Methods & Tools
 * Angular2
 * Visual Studio Code.
