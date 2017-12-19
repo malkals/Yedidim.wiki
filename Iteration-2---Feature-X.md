@@ -5,7 +5,8 @@
 4. [Team Goal](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#team-goal)
 5. [Meeting Summaries](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#meeting-summaries)
 6. [Retrospective](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#retrospective)
-7. [next iteration-3](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#next-iteration-3)
+7. [In next iteration](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#in-next-iteration:)
+8. [next iteration-3](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#next-iteration-3)
 # Iteration Goals
 * To finish the routing- page
 * Create the application open page
@@ -32,9 +33,19 @@ Each team member has a task in this iteration, so that the tasks are properly di
 
 # Retrospective
 We performed all the iteration goals in time. The choice of Fairbase as a database for the software proved to be good.
+
 ### Process, Methods & Tools
+* Angular2
 * Visual Studio Code.
 * SQL Database.
 * Firebase
+
+# In next iteration:
+* notifications
+* accept/ don't accept call
+* locations 
+ 
+
+
 # next iteration-3
 [Go to itr3](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y)
