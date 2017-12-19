@@ -1,9 +1,14 @@
 # Table of Contents
+1. [Iteration Goals](https://github.com/malkals/Yedidim/wiki/Iteration-2-Feature-X#iteration-goals)
+
+
 
 # Iteration Goals
-At this Iteration we would have a////////////////////////
+
+* Create the application open page
 * Open firebase project.
 * Connect between the apps and the firebase
+* start writing DataBase
 # Task Management
 in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<br>
 [Main task board](https://github.com/malkals/Yedidim/projects/1)
