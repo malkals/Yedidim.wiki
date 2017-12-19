@@ -1,5 +1,5 @@
 # Table of Contents
-1. [Iteration Goals](https://github.com/malkals/Yedidim/wiki/Iteration-2-Feature-X#iteration-goals)
+1. [Iteration Goals](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#iteration-goals)
 
 
 
