@@ -41,10 +41,7 @@ We started writing DataBase and inputting initial details of several volunteers.
 * NoSQL Database.
 * Firebase
 
-# In next iteration:
-* notifications
-* accept/ don't accept call
-* locations 
+[planning the iteration](https://github.com/malkals/Yedidim/wiki/Planning-iteration-3)
  
 
 
