@@ -41,7 +41,7 @@ We started writing DataBase and inputting initial details of several volunteers.
 * NoSQL Database.
 * Firebase
 
-# [planning the iteration](https://github.com/malkals/Yedidim/wiki/Planning-iteration-3)
+# [planning the next iteration](https://github.com/malkals/Yedidim/wiki/Planning-iteration-3)
  
 
 
