@@ -14,4 +14,3 @@ So that only volunteers at a location relatively close to the scene of the event
 Estimated time: two weeks.<br>
 ### Guard
 Estimated time: two weeks.<br>
-Estimated time: two weeks.<br>
