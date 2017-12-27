@@ -5,7 +5,7 @@
 4. [Team Goal](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#team-goal)
 5. [Meeting Summaries](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#meeting-summaries)
 6. [Retrospective](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#retrospective)
-7. [planning next iteration](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#in-next-iteration:)
+7. [planning next iteration](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#planning-next-iteration:)
 8. [next iteration-3](https://github.com/malkals/Yedidim/wiki/Iteration-2---Feature-X#next-iteration-3)
 # Iteration Goals
 * To finish the routing- page
