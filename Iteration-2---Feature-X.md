@@ -10,8 +10,6 @@
 # Iteration Goals
 * To finish the routing- page
 * Create the application open page
-* Open firebase project.
-* Connect between the apps and the firebase
 * start writing DataBase
 * volunteer login using username and password 
 # Task Management
