@@ -36,7 +36,7 @@ We started writing DataBase and inputting initial details of several volunteers.
 ### Process, Methods & Tools
 * Angular2
 * Visual Studio Code.
-* NoSQL Database.
+* Nosql, firebase database.
 * Firebase
 
 # [planning next iteration](https://github.com/malkals/Yedidim/wiki/Planning-iteration-3)
