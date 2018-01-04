@@ -3,10 +3,9 @@
 2. [Task Management](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#task-management)
 3. [Main Tasks panel](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#main-tasks-panel)
 4. [Team Goal](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#team-goal)
-5. [Meeting Summaries](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#meeting-summaries)
-6. [Retrospective](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#retrospective)
-7. [planning next iteration](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#planning-next-iteration)
-8. [next iteration-4](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#next-iteration-4)
+5. [Meeting Summaries & Retrospective ](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#meeting-summaries-&-Retrospective)
+6. [planning next iteration](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#planning-next-iteration)
+7. [next iteration-4](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#next-iteration-4)
 # Iteration Goals
 * To finish designs
 * Sending messages to volunteers
