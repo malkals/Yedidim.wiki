@@ -3,7 +3,7 @@
 2. [Task Management](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#task-management)
 3. [Main Tasks panel](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#main-tasks-panel)
 4. [Team Goal](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#team-goal)
-5. [Meeting Summaries & Retrospective ](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#meeting-summaries-&-Retrospective)
+5. [Meeting Summaries & Retrospective ](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#meeting-summaries-&-retrospective)
 6. [planning next iteration](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#planning-next-iteration)
 7. [next iteration-4](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#next-iteration-4)
 # Iteration Goals
