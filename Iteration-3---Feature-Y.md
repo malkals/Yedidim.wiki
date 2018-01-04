@@ -28,13 +28,13 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 # Team Goal
 Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time
 
-# Meeting Summaries
+# Meeting Summaries & Retrospective
 
 In the current iteration we have finished designing all the pages. We made sure the design was uniform and coordinated across all pages of the app.<br>
  We wrote the code for distributing the messages to the volunteers and then filtering the posts according to the location of the volunteers and according to the assistance catogories. We added a voice to the message when a volunteer gets a call.<br>
 The client was very pleased and impressed by the development progress and the beautiful design. He was very impressed with sending and filtering the volunteers' messages.
 The client received a copy of the appellation in order to experiment and give us another opinion at our next meeting with him and also to report bugs in the program <br>
-# Retrospective
+
 We performed all the iteration goals in time. 
 <br>
 
