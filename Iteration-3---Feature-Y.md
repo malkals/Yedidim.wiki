@@ -6,7 +6,7 @@
 5. [Meeting Summaries](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#meeting-summaries)
 6. [Retrospective](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#retrospective)
 7. [planning next iteration](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#planning-next-iteration)
-8. [next iteration-3](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#next-iteration-4)
+8. [next iteration-4](https://github.com/malkals/Yedidim/wiki/Iteration-3---Feature-Y#next-iteration-4)
 # Iteration Goals
 * To finish designs
 * Sending messages to volunteers
