@@ -21,7 +21,7 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 
 ![](https://github.com/malkals/Yedidim/blob/master/3begining.png)
 
-#### at the end Iteration 3:
+#### at the end of Iteration 3:
 ![](https://github.com/malkals/Yedidim/blob/master/3end.png)
 
 # Team Goal
