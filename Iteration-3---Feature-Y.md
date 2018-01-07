@@ -11,6 +11,7 @@
 * Sending messages to volunteers
 * Filter messages by categories
 * Filter messages by location
+* Confirmation page for volunteer and needy
 * Guard
 # Task Management
 in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<br>
