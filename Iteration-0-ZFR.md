@@ -89,7 +89,7 @@ We focus and manufacture the application by knowing the encounter with the clien
 * bootstrap.
 * Angular.<br><br>
 # Deployment
-[our app](https://meuprojeto-1068c.firebaseapp.com/)
+[our app](https://yedidim-project.firebaseapp.com)
 
 
 # [Next iteration 1 MVP](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP)
