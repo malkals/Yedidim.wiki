@@ -2,7 +2,7 @@
 1. [Iteration Goals](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#iteration-goals)
 2. [Task Management](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#task-management)
 3. [Main Tasks panel](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#main-tasks-panel)
-4. [Team Goal]()
+4. [Team Goal](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#team-goal)
 5. [Meeting Summaries and Retrospective ]()
 
 # Iteration Goals
