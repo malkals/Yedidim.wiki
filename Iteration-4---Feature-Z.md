@@ -17,3 +17,5 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time
 
 # Meeting Summaries and Retrospective
+
+### Process, Methods & Tools
