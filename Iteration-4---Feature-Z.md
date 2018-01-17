@@ -34,6 +34,17 @@ The volunteer decides whether to leave for reading or not, and also sends a mess
 * We met again with the organization and presented them with the product that we could provide and re-evaluate our expectations. We continued to be in constant contact with the organization in miles and telephones during the entire project.
 * During the project, we dealt with a problem that the organization contacted us but because of the size of the project and the short time there is a possibility for additional developments of the project in which the organization is interested.
   * 
+## Reflecting on the project and the course
+### The main lessons we have learned:
+* Learn how to interact with customers, how to focus on key requirements and explain customers about technology to non-technical people.
+* Teamwork- In this project we learned to work together as a team, how to divide the work between us. Since we work as a group, each of us updates the code using his own computer, and we had to learn to manage and prevent work-related problems.
+* Schedule management - Throughout the project, we learned about the meaning and importance of managing time for maximum success.
+### Challenges
+* New technologies: During the project we were exposed to a number of new technologies. Since we did not have a team of experts in these technologies, we had to spend some time to understand how to use them as a team.
+* Working with a project client: During the project we had to deal with the real customer requirements and do things as he wanted and see fit.
+* Project size: For the first time during our studies we had to deal with one large and complex project, so we need to learn and adjust the different way to work.
+
+
 # Meeting Summaries and Retrospective
 
 ### Process, Methods & Tools
