@@ -17,14 +17,17 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 #### at the end of Iteration 4:
 # Team Goal
 Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time
-# Documentation on the product
+### Documentation on the product
 * The system was developed as a web system with a server side and a client in Angular 2. It relies on  firebase database.
 * The system was developed as an application for the needy and for the volunteer who serves as a database. The role of the application is to receive requests from needy people and distribute them to the relevant volunteers by category of help and location.
 * In the application of the needy, it is possible to send a help call to the volunteer.
 The volunteer decides whether to leave for reading or not, and also sends a message to the needy person who volunteers on the way.
 * During the course we built an application that provides this body with the ability to send messages in real time to the volunteer, filter relevant messages, and send a response message to the needy in real time ect.
 
-
+### Discussion on the spirit / values of the staff
+* We worked with some new programming languages we had never learned in Angular 2.
+* New programming languages caused some difficulty, but we were able to overcome it with the help of the teaching staff.
+* During the work a company from the staff finished their tasks earlier than others, they helped other team members. This allows the spread of knowledge among all of us.
 
 # Meeting Summaries and Retrospective
 
