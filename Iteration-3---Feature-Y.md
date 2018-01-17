@@ -10,7 +10,7 @@
 * To finish designs
 * Sending messages to volunteers
 * Filter messages by categories
-* Filter messages by location
+* Filter messages by city
 * Confirmation page for volunteer and needy
 * Guard
 # Task Management
