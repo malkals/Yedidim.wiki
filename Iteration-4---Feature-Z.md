@@ -7,7 +7,7 @@
 6. [Discussion on the spirit / values of the staff](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#discussion-on-the-spirit--values-of-the-staff)
 8. [Discussion on the development process](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#discussion-on-the-development-process)
 9. [Reflecting on the project and the course](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#reflecting-on-the-project-and-the-course)
-10. [Meeting Summaries and Retrospective ](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#meeting-summaries-and-retrospective)
+10. [Meeting Summaries and Retrospective ]()
 
 # Iteration Goals
 * We will do a series of tests (in addition to testing of each iteration) on the application, server and database.<br>
