@@ -22,11 +22,11 @@ At this Iteration we would have a prototype software complete. The prototype sof
 [yedidim-app](https://www.google.com/url?q=https%3A%2F%2Fyedidim-project.firebaseapp.com&sa=D&sntz=1&usg=AFQjCNHjDZp9NaIdjJHbsevz167z66aTtw)
 
 # Screenshots
-![1](https://github.com/malkals/Yedidim/blob/master/first-page.png)
-![2](https://github.com/malkals/Yedidim/blob/master/login-page.png)
-![3](https://github.com/malkals/Yedidim/blob/master/request.png)
-![4](https://github.com/malkals/Yedidim/blob/master/request2.png)
-![5](https://github.com/malkals/Yedidim/blob/master/request2.png)
+![1](https://github.com/malkals/Yedidim/blob/master/pictures/first-page.png)
+![2](https://github.com/malkals/Yedidim/blob/master/pictures/login-page.png)
+![3](https://github.com/malkals/Yedidim/blob/master/pictures/request.png)
+![4](https://github.com/malkals/Yedidim/blob/master/pictures/request2.png)
+![5](https://github.com/malkals/Yedidim/blob/master/pictures/request2.png)
 # Team goals:
 
 Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time
@@ -38,9 +38,9 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 
 # Main Tasks panel
 ### at the beggining of Iteration 1:
-![](https://github.com/malkals/Yedidim/blob/master/11.png)
+![](https://github.com/malkals/Yedidim/blob/master/pictures/11.png)
 ### at the end Iteration 1: 
-![](https://github.com/malkals/Yedidim/blob/master/33.png)
+![](https://github.com/malkals/Yedidim/blob/master/pictures/33.png)
 # Meeting Summaries
 After a meeting with the organization, we received feedback from them that the project is progressing in the right way and they are satisfied, we make sure to update them once a few days about changes and content development that are carried out in the application
 
