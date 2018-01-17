@@ -23,7 +23,7 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time
 ### Documentation on the product
 * The system was developed as a web system with a server side and a client in Angular 2. It relies on  firebase database.
-* The system was developed as an application for the needy and for the volunteer who serves as a database. The role of the application is to receive requests from needy people and distribute them to the relevant volunteers by category of help and location.
+* The system was developed as an application for the needy and for the volunteer who serves as a database. The role of the application is to receive requests from needy people and distribute them to the relevant volunteers filtered by category of help and location.
 * In the application of the needy, it is possible to send a help call to the volunteer.
 The volunteer decides whether to leave for reading or not, and also sends a message to the needy person who volunteers on the way.
 * During the course we built an application that provides this body with the ability to send messages in real time to the volunteer, filter relevant messages, and send a response message to the needy in real time ect.
@@ -35,7 +35,7 @@ The volunteer decides whether to leave for reading or not, and also sends a mess
 ### Discussion on the development process
 * At first we met with the organization, heard the problems they face today and gave an idea for solving the problem.
 * After that we started working on the app. We saw what we could and could not provide to the organization because of lack of time or ability during the course of studies.
-* We met again with the organization and presented them with the product that we could provide and re-evaluate our expectations. We continued to be in constant contact with the organization in miles and telephones during the entire project.
+* We met again with the organization and presented them with the product that we could provide and re-evaluate our expectations. We continued to be in constant contact with the organization in emails and telephones during the entire project.
 * During the project, we dealt with a problem that the organization contacted us but because of the size of the project and the short time there is a possibility for additional developments of the project in which the organization is interested.
     * Locating volunteers by location with GPS technology
     * Delete a message after the volunteer has accepted a call
