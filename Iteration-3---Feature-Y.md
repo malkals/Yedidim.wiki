@@ -23,7 +23,7 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 ![](https://github.com/malkals/Yedidim/blob/master/3begining.png)
 
 #### at the end of Iteration 3:
-![](https://github.com/malkals/Yedidim/blob/master/3end.png)
+![](https://github.com/malkals/Yedidim/blob/master/taskman1.png)
 
 # Team Goal
 Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time
