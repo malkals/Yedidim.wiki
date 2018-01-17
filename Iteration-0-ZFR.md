@@ -92,7 +92,7 @@ We focus and manufacture the application by knowing the encounter with the clien
 [our app](https://yedidim-project.firebaseapp.com)
 
 # Planning the next iteration
-[Next iteration 1 MVP](https://github.com/malkals/Yedidim/milestone/2)
+[Next iteration 1 MVP](https://github.com/malkals/Yedidim/wiki/iteration-1-main-function)
 
 # [Next iteration 1 MVP](https://github.com/malkals/Yedidim/wiki/Iteration-1-MVP)
 
