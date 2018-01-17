@@ -1,5 +1,5 @@
 # Table of Contents
-1. [Iteration Goals]()
+1. [Iteration Goals](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#iteration-goals)
 2. [Task Management]()
 3. [Main Tasks panel]()
 4. [Team Goal]()
