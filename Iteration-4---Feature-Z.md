@@ -6,6 +6,8 @@
 5. [Meeting Summaries and Retrospective ](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#meeting-summaries-and-retrospective)
 
 # Iteration Goals
+* We will do a series of tests (in addition to testing of each iteration) on the application, server and database.<br>
+* We will meet with our client to show them the final product and hear what they have to say about an experiment they have made.
 
 # Task Management
 in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<br>
