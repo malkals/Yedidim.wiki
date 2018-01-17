@@ -60,17 +60,17 @@ Risk High-Medium-Low.
 
 
 ### Deployment Diagrams
-![](https://github.com/malkals/Yedidim/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png)
+![](https://github.com/malkals/Yedidim/blob/master/pictures/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png)
 ### CRC Cards 
-![crc cards](https://github.com/malkals/Yedidim/blob/master/Crc%20cards-page-0.jpg)
-![crc cards](https://github.com/malkals/Yedidim/blob/master/Crc%20cards-page-1.jpg)
+![crc cards](https://github.com/malkals/Yedidim/blob/master/pictures/Crc%20cards-page-0.jpg)
+![crc cards](https://github.com/malkals/Yedidim/blob/master/pictures/Crc%20cards-page-1.jpg)
 ### [Class Diagram](https://github.com/malkals/Yedidim/wiki/Inception#class-diagram)
 
 ### Behavior : Sequence Diagrams
 Needy asks for help:
-![sequence Diagram](https://github.com/malkals/Yedidim/blob/master/sequence%20diagram.png)
+![sequence Diagram](https://github.com/malkals/Yedidim/blob/master/pictures/sequence%20diagram.png)
 Volunteer adds a profession to his skills list
-![sequence Diagram](https://github.com/malkals/Yedidim/blob/master/uml2.png)
+![sequence Diagram](https://github.com/malkals/Yedidim/blob/master/pictures/uml2.png)
 ### Persistence
 The data will be stored in firebase's  Cloud Firestore DB which will allow us the  realtime fact we need,
 the Data model In Cloud Firestore is collections and documents, the unit of storage is the document. A document is a lightweight record that contains fields, which map to values. Each document is identified by a name.Documents live in collections, which are simply containers for documents.<br>
