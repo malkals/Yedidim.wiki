@@ -4,5 +4,12 @@
 3. [Main Tasks panel]()
 4. [Team Goal]()
 5. [Meeting Summaries and Retrospective ]()
-### at the beggining of Iteration 4:
-### at the end of Iteration 4:
+
+# Iteration Goals
+
+# Task Management
+in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<br>
+[Main task board](https://github.com/malkals/Yedidim/projects/1)
+# Main Tasks panel
+#### at the beginning of Iteration 4:
+#### at the end of Iteration 4:
