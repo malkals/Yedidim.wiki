@@ -13,3 +13,7 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 # Main Tasks panel
 #### at the beginning of Iteration 4:
 #### at the end of Iteration 4:
+# Team Goal
+Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time
+
+# Meeting Summaries and Retrospective
