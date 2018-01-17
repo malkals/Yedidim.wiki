@@ -20,7 +20,7 @@ in [issues](https://github.com/malkals/Yedidim/issues)  You can see our tasks.<b
 # Main Tasks panel
 #### at the beggining of Iteration 3:
 
-![](https://github.com/malkals/Yedidim/blob/master/3begining.png)
+![](https://github.com/malkals/Yedidim/blob/master/taskman2.png)
 
 #### at the end of Iteration 3:
 ![](https://github.com/malkals/Yedidim/blob/master/taskman1.png)
