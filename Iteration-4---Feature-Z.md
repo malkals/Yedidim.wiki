@@ -37,7 +37,9 @@ The volunteer decides whether to leave for reading or not, and also sends a mess
 * After that we started working on the app. We saw what we could and could not provide to the organization because of lack of time or ability during the course of studies.
 * We met again with the organization and presented them with the product that we could provide and re-evaluate our expectations. We continued to be in constant contact with the organization in miles and telephones during the entire project.
 * During the project, we dealt with a problem that the organization contacted us but because of the size of the project and the short time there is a possibility for additional developments of the project in which the organization is interested.
-  * 
+    * Locating volunteers by location with GPS technology
+    * Delete a message after the volunteer has accepted a call
+
 ## Reflecting on the project and the course
 ### The main lessons we have learned:
 * Learn how to interact with customers, how to focus on key requirements and explain customers about technology to non-technical people.
