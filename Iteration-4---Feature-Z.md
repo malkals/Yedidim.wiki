@@ -3,7 +3,11 @@
 2. [Task Management](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#task-management)
 3. [Main Tasks panel](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#main-tasks-panel)
 4. [Team Goal](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#team-goal)
-5. [Meeting Summaries and Retrospective ](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#meeting-summaries-and-retrospective)
+5. [Documentation on the product](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#documentation-on-the-product)
+6.[Discussion on the spirit / values of the staff](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#discussion-on-the-spirit--values-of-the-staff)
+7.[Discussion on the development process](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#discussion-on-the-development-process)
+8.[Reflecting on the project and the course](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#reflecting-on-the-project-and-the-course)
+9. [Meeting Summaries and Retrospective ](https://github.com/malkals/Yedidim/wiki/Iteration-4---Feature-Z#meeting-summaries-and-retrospective)
 
 # Iteration Goals
 * We will do a series of tests (in addition to testing of each iteration) on the application, server and database.<br>
@@ -54,4 +58,3 @@ The volunteer decides whether to leave for reading or not, and also sends a mess
 
 
 
-### Process, Methods & Tools
