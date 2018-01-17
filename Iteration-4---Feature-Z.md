@@ -46,5 +46,12 @@ The volunteer decides whether to leave for reading or not, and also sends a mess
 
 
 # Meeting Summaries and Retrospective
+* We met with a member of the yedidim organization. We showed them all the product work and reviewed the code with them.
+* our client deeply impressed. He saw the effort we put to achive the most in such a little time and complimented us about our seriousness and the significant progress since our last session.
+* Basically, the client felt massive satisfied from the product we have shown to him.
+### the next step
+* We hope that with the help of the system, the yedidim organization will be able to obtain a broader picture of Cases of assistance is actually happening and thus provide a better response to needys
+
+
 
 ### Process, Methods & Tools
