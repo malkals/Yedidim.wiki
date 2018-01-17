@@ -28,7 +28,12 @@ The volunteer decides whether to leave for reading or not, and also sends a mess
 * We worked with some new programming languages we had never learned in Angular 2.
 * New programming languages caused some difficulty, but we were able to overcome it with the help of the teaching staff.
 * During the work a company from the staff finished their tasks earlier than others, they helped other team members. This allows the spread of knowledge among all of us.
-
+### Discussion on the development process
+* At first we met with the organization, heard the problems they face today and gave an idea for solving the problem.
+* After that we started working on the app. We saw what we could and could not provide to the organization because of lack of time or ability during the course of studies.
+* We met again with the organization and presented them with the product that we could provide and re-evaluate our expectations. We continued to be in constant contact with the organization in miles and telephones during the entire project.
+* During the project, we dealt with a problem that the organization contacted us but because of the size of the project and the short time there is a possibility for additional developments of the project in which the organization is interested.
+  * 
 # Meeting Summaries and Retrospective
 
 ### Process, Methods & Tools
